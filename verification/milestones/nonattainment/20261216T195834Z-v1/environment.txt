@@ -1,0 +1,63 @@
+Development verification environment (sanitized record)
+
+capture_started_utc: 2026-12-16T20:14:33Z
+capture_finished_utc: 2026-12-16T20:16:03Z
+os: Ubuntu 26.04.1 LTS
+kernel: Linux 7.0.0-48-generic x86_64 GNU/Linux
+cpu_count: 38
+memory_total_kib: 387642688
+python: 3.14.4
+git: git version 2.53.0
+lake: Lake version 5.0.0-src+0b77e12 (Lean version 4.37.0-rc1)
+lean: Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+lean-toolchain: leanprover/lean4:v4.37.0-rc1 (sha256 f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7)
+lake-manifest.json sha256: 67a445a079e3d68b769b0096b9185c2d11dac813c6aaacd1db9d2205a8cab98e
+lakefile.toml (workspace) sha256: d12e0e1c7f8fe7e13e69843fd22e7d2bcc349629117e72488bb8fc44800b17f0
+clock: NTPSynchronized=no
+process niceness: 19
+
+dependency revisions (actual git HEAD vs lake-manifest.json):
+  mathlib: pinned 31ce06eaadf4a200c0e1407c5f10953cf606b8f8 actual 31ce06eaadf4a200c0e1407c5f10953cf606b8f8 match=True
+  plausible: pinned 0d8633efc105d6b15b59a8103614ae0291ee8827 actual 0d8633efc105d6b15b59a8103614ae0291ee8827 match=True
+  LeanSearchClient: pinned 146200e1ecbf7397e361475b5c0905adc5fe0670 actual 146200e1ecbf7397e361475b5c0905adc5fe0670 match=True
+  importGraph: pinned cf947504529b8e2ee114e852133d13e4ac923e9b actual cf947504529b8e2ee114e852133d13e4ac923e9b match=True
+  proofwidgets: pinned 197b8bdfd8bbfea6dff6ac04170a710b231c3aaa actual 197b8bdfd8bbfea6dff6ac04170a710b231c3aaa match=True
+  aesop: pinned 637fdbb8689a3387a82568b07355231f892144d7 actual 637fdbb8689a3387a82568b07355231f892144d7 match=True
+  Qq: pinned ad0c9f87cfe7b41b93446472004724a1646a22f4 actual ad0c9f87cfe7b41b93446472004724a1646a22f4 match=True
+  batteries: pinned 87486d547af639cb39c01f0d2f8025aa47d7dde1 actual 87486d547af639cb39c01f0d2f8025aa47d7dde1 match=True
+  Cli: pinned c830de39b67d5d447d854a4e390fff9bb0a9c897 actual c830de39b67d5d447d854a4e390fff9bb0a9c897 match=True
+
+commands (argv as executed; cwd <WORKSPACE>; inherited niceness 19):
+  deps: /usr/bin/python3 -I <HELPER_CONFIG>/templates/verify_targets.py deps --manifest lake-manifest.json --json <EVIDENCE>/deps.json
+    start 2026-12-16T20:14:34Z end 2026-12-16T20:14:34Z exit 0
+  build: /usr/bin/python3 -I <HELPER_CONFIG>/templates/verify_targets.py build --targets <EVIDENCE>/targets.json
+    start 2026-12-16T20:14:34Z end 2026-12-16T20:15:00Z exit 0
+  audit: /usr/bin/python3 -I <HELPER_CONFIG>/templates/verify_targets.py audit --targets <EVIDENCE>/targets.json --out <EVIDENCE>/run --timeout 7200
+    start 2026-12-16T20:15:00Z end 2026-12-16T20:15:05Z exit 0
+
+per-target Lean runs (lake env lean on a temporary copy with appended #check / #print axioms):
+  Research/ExactOptimalityP11/cert/P11Cert/Final.lean: exit 0, wall 4.84 s, peak process RSS 4279980 KiB, warnings 0, errors 0
+
+researchctl development checks (verify.sh + audit_theorem.sh + raw #print axioms):
+  Research/ExactOptimalityP11/cert/P11Cert/Final.lean::P11.p11_claims: 1 passing CHECK_FINISHED event(s); first 2026-12-16T19:58:34Z (line 267), latest 2026-12-16T19:58:34Z; latest tree hash matches current: True
+  Research/ExactOptimalityP11/cert/P11Cert/Final.lean::P11.p11_main: 1 passing CHECK_FINISHED event(s); first 2026-12-16T19:59:22Z (line 274), latest 2026-12-16T19:59:22Z; latest tree hash matches current: True
+  Research/ExactOptimalityP11/cert/P11Cert/Final.lean::P11.lowerBound: 1 passing CHECK_FINISHED event(s); first 2026-12-16T20:00:11Z (line 281), latest 2026-12-16T20:00:11Z; latest tree hash matches current: True
+
+sanitization: absolute local paths were replaced by <WORKSPACE>, <EVIDENCE>, <ARCHIVE_HOME> and ~.
+These files are therefore not the original byte streams; originals are retained privately with SHA-256:
+  audit-report.json: ca328ce1762a1b5301fdc5d771c414a656d149659ee52363873fa079e306ee04
+  axioms.log: a78807444047d312cf81bcc89e01a923661dae5a5229376352cb757c98806e4c
+  compile.log[1]: d4bd5c504e8bff16299354069ea5568568b43a4b3659dad0cf5a7a3765c79ebc
+  researchctl-run-00087-verify.log: 3a77b6f9ccadd6e80102f870cde8013e87424a4c9723f29d8a9f59fd5bcaab29
+  researchctl-run-00088-audit.log: 15c1870a27b82cfd3937291653876073fa049a705a587a94aefc9248874fb3f1
+  researchctl-run-00089-raw-axioms.log: a5fa5b97e732e58ffda1f8eaa03866dba533ca96a22cf2fc14d58a7fa4c68d28
+  researchctl-run-00090-verify.log: 3a77b6f9ccadd6e80102f870cde8013e87424a4c9723f29d8a9f59fd5bcaab29
+  researchctl-run-00091-audit.log: a323774cee925da0f3c61d6797139331ee0d6abbde7e3ee2bd7307e97d0f9d26
+  researchctl-run-00092-raw-axioms.log: 71117766fa035bce726d83c3ea3b84efa9e0df5361207386d1b73c96d104281d
+  researchctl-run-00093-verify.log: 3a77b6f9ccadd6e80102f870cde8013e87424a4c9723f29d8a9f59fd5bcaab29
+  researchctl-run-00094-audit.log: 92443d314b53b7a5029a4ddc37bcb0041c8c9b1f0fa7a513cdbe27f7cea71a92
+  researchctl-run-00095-raw-axioms.log: 9f258248f005e60fc0c8aeec728a86b965dc59ec40ce0ff403b2155cfe0dcf87
+  statements.log: 0f7a2ca29d2005fba56e48dc84f71377f692bcde17ccd70b9867904915bdd258
+
+commit/tag signing: unsigned
+archived by: research-private-archive 1.0.0, protocol 1.0 (2026-12-11)

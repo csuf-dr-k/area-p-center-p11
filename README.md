@@ -10,9 +10,28 @@ Exact results for covering the closed unit square by eleven closed Euclidean dis
 
 | Claim | Status | Lean declaration(s) | First verified (UTC) | Milestone tag |
 |---|---|---|---|---|
+| `nonattainment` — Finite non-attainment for p = 11 | VERIFIED_STANDARD_FOUNDATIONS | `P11.p11_claims` | 2026-12-16T19:58:34Z | `proof/nonattainment/20261216T195834Z-v1` |
 | `optimality` — Exact global minimum covering radius for p = 11 | VERIFIED_STANDARD_FOUNDATIONS | `P11.lowerBound`, `P11.p11_main` | 2026-12-16T20:00:11Z | `proof/optimality/20261216T200011Z-v1` |
 
 ## Exact statements
+
+### Finite non-attainment for p = 11 (`nonattainment`, revision 1)
+
+**Statement.** Q = [0,1]^2 (closed); Pt = R x R; sqd = squared Euclidean distance; Cover S F r := 0 <= r and every v in S has some i with sqd v (F i) <= r^2 (closed disks, repeated centers allowed); rho p S := sInf {r | exists F : Fin p -> Pt, (forall i, F i in Q) and Cover S F r}; R11 := sqrt of the t-coordinate of the unique root, in an explicit rational box Bx, of an exact 6-variable algebraic system encoding the doubly mirror-symmetric 4-3-4 layout (21251601649318384587/10^20 < R11 < 21251601649318384588/10^20). Theorem (non-attainment, with the full claim register): for every finite set V of points of Q (including the empty set), rho 11 V < R11 and rho 11 V < rho 11 Q; together with the existence and uniqueness of the root in Bx, the covering of Q at R11, the lower bound (L), rho 11 Q = R11 and IsLeast {r | exists F, Cover Q F r} R11.
+
+**Scope.** Proved: (N1) rho 11 V < R11 and (N2) rho 11 V < rho 11 Q for every finite V contained in Q, as part of P11.p11_claims, which also states (C0), (U), (L), rho 11 Q = R11 and IsLeast. Not claimed: anything about infinite proper subsets of Q.
+
+**Formal declarations.**
+
+- `P11.p11_claims` in `Research/ExactOptimalityP11/cert/P11Cert/Final.lean`; axioms: propext, Classical.choice, Quot.sound
+
+Elaborated types: `verification/milestones/nonattainment/20261216T195834Z-v1/statements.log`.
+
+**Known limitations.**
+
+- The far field rests on 2,031 generated certificate modules (about 2.7 GiB of Lean source, about 656 module-build hours); each module was kernel-checked once when Lake built it; no independent replay of the build output (e.g. lean4checker) and no clean-room rebuild has been done.
+- The far-field engine and the generators are untrusted float/heuristic tooling; every certificate instruction is re-checked by the Lean kernel.
+- Not yet reviewed by the researchers (AXIOM-AUDITED, not RESEARCH-REVIEWED).
 
 ### Exact global minimum covering radius for p = 11 (`optimality`, revision 1)
 
@@ -65,6 +84,7 @@ manifest is `verification/milestones/<claim>/<UTC>-v<N>/source.sha256` (`sha256s
 
 Observed development resources (per principal source file):
 
+- `nonattainment` / `Research/ExactOptimalityP11/cert/P11Cert/Final.lean`: wall 4.84 s, peak process RSS 4.08 GiB (development machine; checking only, certificate generation was not re-run)
 - `optimality` / `Research/ExactOptimalityP11/cert/P11Cert/Final.lean`: wall 4.84 s, peak process RSS 4.08 GiB (development machine; checking only, certificate generation was not re-run)
 
 ## Evidence layout

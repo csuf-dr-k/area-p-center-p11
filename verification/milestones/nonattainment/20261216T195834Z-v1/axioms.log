@@ -1,0 +1,8 @@
+-- P11.p11_claims (Research/ExactOptimalityP11/cert/P11Cert/Final.lean)
+'P11.p11_claims' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+-- P11.p11_main (Research/ExactOptimalityP11/cert/P11Cert/Final.lean)
+'P11.p11_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+-- P11.lowerBound (Research/ExactOptimalityP11/cert/P11Cert/Final.lean)
+'P11.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]

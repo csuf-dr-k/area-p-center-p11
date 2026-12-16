@@ -1,0 +1,17 @@
+-- P11.p11_claims (Research/ExactOptimalityP11/cert/P11Cert/Final.lean)
+P11.p11_claims : (∃! x, x ∈ P11.Bx ∧ P11.sys x = 0) ∧
+  (∃ F, (∀ (i : Fin 11), F i ∈ P11.Q) ∧ P11.Cover P11.Q F P11.R11) ∧
+    (∀ (F : Fin 11 → P11.Pt) (r : ℝ), P11.Cover P11.Q F r → P11.R11 ≤ r) ∧
+      P11.rho 11 P11.Q = P11.R11 ∧
+        IsLeast {r | ∃ F, P11.Cover P11.Q F r} P11.R11 ∧
+          (∀ (V : Finset P11.Pt), (∀ v ∈ V, v ∈ P11.Q) → P11.rho 11 ↑V < P11.R11) ∧
+            ∀ (V : Finset P11.Pt), (∀ v ∈ V, v ∈ P11.Q) → P11.rho 11 ↑V < P11.rho 11 P11.Q
+
+-- P11.p11_main (Research/ExactOptimalityP11/cert/P11Cert/Final.lean)
+P11.p11_main : (P11.rho 11 P11.Q = P11.R11 ∧
+    IsLeast {r | ∃ F, P11.Cover P11.Q F r} P11.R11 ∧
+      ∀ (V : Finset P11.Pt), (∀ v ∈ V, v ∈ P11.Q) → P11.rho 11 ↑V < P11.rho 11 P11.Q) ∧
+  P11.FarFieldW
+
+-- P11.lowerBound (Research/ExactOptimalityP11/cert/P11Cert/Final.lean)
+P11.lowerBound : P11.LowerBound
