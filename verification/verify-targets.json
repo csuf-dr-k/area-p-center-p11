@@ -1,0 +1,45 @@
+{
+  "schema": "research-private-archive/verify-targets-v1",
+  "lean_libs": [
+    "P11Cert"
+  ],
+  "forbidden_axioms": [
+    "Lean.ofReduceBool",
+    "Lean.trustCompiler",
+    "sorryAx"
+  ],
+  "targets": [
+    {
+      "file": "Research/ExactOptimalityP11/cert/P11Cert/Final.lean",
+      "declarations": [
+        {
+          "name": "P11.p11_claims",
+          "allowed_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "required_axioms": []
+        },
+        {
+          "name": "P11.p11_main",
+          "allowed_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "required_axioms": []
+        },
+        {
+          "name": "P11.lowerBound",
+          "allowed_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "required_axioms": []
+        }
+      ]
+    }
+  ]
+}

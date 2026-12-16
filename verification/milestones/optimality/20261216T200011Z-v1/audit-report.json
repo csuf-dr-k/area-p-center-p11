@@ -1,0 +1,88 @@
+{
+  "schema": "research-private-archive/audit-report-v1",
+  "started_utc": "2026-12-16T20:15:00+00:00",
+  "cwd_note": "commands run from the Lean project root",
+  "targets": [
+    {
+      "file": "Research/ExactOptimalityP11/cert/P11Cert/Final.lean",
+      "sha256_before": "1043aea07ffdb59776a3f28dd1e5e77fec8d681a6201c23650a79cba82d9d03f",
+      "sha256_after": "1043aea07ffdb59776a3f28dd1e5e77fec8d681a6201c23650a79cba82d9d03f",
+      "log": "target-001.log",
+      "run": {
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "<EVIDENCE>/run/tmp/target-001.lean"
+        ],
+        "start_utc": "2026-12-16T20:15:00+00:00",
+        "end_utc": "2026-12-16T20:15:05+00:00",
+        "wall_seconds": 4.84,
+        "exit_status": 0,
+        "timed_out": false,
+        "peak_process_rss_kib": 4279980
+      },
+      "error_lines": [],
+      "warning_lines": [],
+      "declarations": [
+        {
+          "name": "P11.p11_claims",
+          "allowed_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "required_axioms": [],
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "check_output": "P11.p11_claims : (∃! x, x ∈ P11.Bx ∧ P11.sys x = 0) ∧\n  (∃ F, (∀ (i : Fin 11), F i ∈ P11.Q) ∧ P11.Cover P11.Q F P11.R11) ∧\n    (∀ (F : Fin 11 → P11.Pt) (r : ℝ), P11.Cover P11.Q F r → P11.R11 ≤ r) ∧\n      P11.rho 11 P11.Q = P11.R11 ∧\n        IsLeast {r | ∃ F, P11.Cover P11.Q F r} P11.R11 ∧\n          (∀ (V : Finset P11.Pt), (∀ v ∈ V, v ∈ P11.Q) → P11.rho 11 ↑V < P11.R11) ∧\n            ∀ (V : Finset P11.Pt), (∀ v ∈ V, v ∈ P11.Q) → P11.rho 11 ↑V < P11.rho 11 P11.Q",
+          "axiom_report": "'P11.p11_claims' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "problems": [],
+          "pass": true
+        },
+        {
+          "name": "P11.p11_main",
+          "allowed_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "required_axioms": [],
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "check_output": "P11.p11_main : (P11.rho 11 P11.Q = P11.R11 ∧\n    IsLeast {r | ∃ F, P11.Cover P11.Q F r} P11.R11 ∧\n      ∀ (V : Finset P11.Pt), (∀ v ∈ V, v ∈ P11.Q) → P11.rho 11 ↑V < P11.rho 11 P11.Q) ∧\n  P11.FarFieldW",
+          "axiom_report": "'P11.p11_main' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "problems": [],
+          "pass": true
+        },
+        {
+          "name": "P11.lowerBound",
+          "allowed_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "required_axioms": [],
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "check_output": "P11.lowerBound : P11.LowerBound",
+          "axiom_report": "'P11.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "problems": [],
+          "pass": true
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "pass": true,
+  "finished_utc": "2026-12-16T20:15:05+00:00"
+}

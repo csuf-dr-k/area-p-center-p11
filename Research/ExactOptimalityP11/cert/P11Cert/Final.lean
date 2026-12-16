@@ -1,0 +1,4720 @@
+module
+
+public import P11Cert.Front
+public import P11Cert.K00
+public import P11Cert.K01
+public import P11Cert.K02
+public import P11Cert.W00T000
+public import P11Cert.W00T001
+public import P11Cert.W00T002
+public import P11Cert.W00T003
+public import P11Cert.W00T004
+public import P11Cert.W00T005
+public import P11Cert.W00T006
+public import P11Cert.W00T007
+public import P11Cert.W00T008
+public import P11Cert.W00T009
+public import P11Cert.W00T010
+public import P11Cert.W00T011
+public import P11Cert.W00T012
+public import P11Cert.W00T013
+public import P11Cert.W00T014
+public import P11Cert.W00T015
+public import P11Cert.W00T016
+public import P11Cert.W00T017
+public import P11Cert.W00T018
+public import P11Cert.W00T019
+public import P11Cert.W00T020
+public import P11Cert.W00T021
+public import P11Cert.W00T022
+public import P11Cert.W00T023
+public import P11Cert.W00T024
+public import P11Cert.W00T025
+public import P11Cert.W00T026
+public import P11Cert.W00T027
+public import P11Cert.W00T028
+public import P11Cert.W00T029
+public import P11Cert.W00T030
+public import P11Cert.W00T031
+public import P11Cert.W00T032
+public import P11Cert.W00T033
+public import P11Cert.W00T034
+public import P11Cert.W00T035
+public import P11Cert.W00T036
+public import P11Cert.W00T037
+public import P11Cert.W00T038
+public import P11Cert.W00T039
+public import P11Cert.W00T040
+public import P11Cert.W00T041
+public import P11Cert.W00T042
+public import P11Cert.W00T043
+public import P11Cert.W00T044
+public import P11Cert.W00T045
+public import P11Cert.W00T046
+public import P11Cert.W00T047
+public import P11Cert.W00T048
+public import P11Cert.W00T049
+public import P11Cert.W00T050
+public import P11Cert.W00T051
+public import P11Cert.W00T052
+public import P11Cert.W00T053
+public import P11Cert.W00T054
+public import P11Cert.W00T055
+public import P11Cert.W00T056
+public import P11Cert.W00T057
+public import P11Cert.W00T058
+public import P11Cert.W00T059
+public import P11Cert.W00T060
+public import P11Cert.W00T061
+public import P11Cert.W00T062
+public import P11Cert.W00T063
+public import P11Cert.W00T064
+public import P11Cert.W00T065
+public import P11Cert.W00T066
+public import P11Cert.W00T067
+public import P11Cert.W00T068
+public import P11Cert.W00T069
+public import P11Cert.W00T070
+public import P11Cert.W00T071
+public import P11Cert.W00T072
+public import P11Cert.W00T073
+public import P11Cert.W00T074
+public import P11Cert.W00T075
+public import P11Cert.W00T076
+public import P11Cert.W00T077
+public import P11Cert.W00T078
+public import P11Cert.W00T079
+public import P11Cert.W00T080
+public import P11Cert.W00T081
+public import P11Cert.W00T082
+public import P11Cert.W00T083
+public import P11Cert.W00T084
+public import P11Cert.W00T085
+public import P11Cert.W00T086
+public import P11Cert.W00T087
+public import P11Cert.W00T088
+public import P11Cert.W00T089
+public import P11Cert.W00T090
+public import P11Cert.W00T091
+public import P11Cert.W00T092
+public import P11Cert.W00T093
+public import P11Cert.W00T094
+public import P11Cert.W00T095
+public import P11Cert.W00T096
+public import P11Cert.W00T097
+public import P11Cert.W00T098
+public import P11Cert.W00T099
+public import P11Cert.W00T100
+public import P11Cert.W00T101
+public import P11Cert.W00T102
+public import P11Cert.W00T103
+public import P11Cert.W00T104
+public import P11Cert.W00T105
+public import P11Cert.W00T106
+public import P11Cert.W00T107
+public import P11Cert.W00T108
+public import P11Cert.W00T109
+public import P11Cert.W00T110
+public import P11Cert.W00T111
+public import P11Cert.W00T112
+public import P11Cert.W00T113
+public import P11Cert.W00T114
+public import P11Cert.W00T115
+public import P11Cert.W00T116
+public import P11Cert.W00T117
+public import P11Cert.W00T118
+public import P11Cert.W00T119
+public import P11Cert.W00T120
+public import P11Cert.W00T121
+public import P11Cert.W00T122
+public import P11Cert.W00T123
+public import P11Cert.W00T124
+public import P11Cert.W00T125
+public import P11Cert.W00T126
+public import P11Cert.W00T127
+public import P11Cert.W01T000
+public import P11Cert.W01T001
+public import P11Cert.W01T002
+public import P11Cert.W01T003
+public import P11Cert.W01T004
+public import P11Cert.W01T005
+public import P11Cert.W01T006
+public import P11Cert.W01T007
+public import P11Cert.W01T008
+public import P11Cert.W01T009
+public import P11Cert.W01T010
+public import P11Cert.W01T011
+public import P11Cert.W01T012
+public import P11Cert.W01T013
+public import P11Cert.W01T014
+public import P11Cert.W01T015
+public import P11Cert.W01T016
+public import P11Cert.W01T017
+public import P11Cert.W01T018
+public import P11Cert.W01T019
+public import P11Cert.W01T020
+public import P11Cert.W01T021
+public import P11Cert.W01T022
+public import P11Cert.W01T023
+public import P11Cert.W01T024
+public import P11Cert.W01T025
+public import P11Cert.W01T026
+public import P11Cert.W01T027
+public import P11Cert.W01T028
+public import P11Cert.W01T029
+public import P11Cert.W01T030
+public import P11Cert.W01T031
+public import P11Cert.W01T032
+public import P11Cert.W01T033
+public import P11Cert.W01T034
+public import P11Cert.W01T035
+public import P11Cert.W01T036
+public import P11Cert.W01T037
+public import P11Cert.W01T038
+public import P11Cert.W01T039
+public import P11Cert.W01T040
+public import P11Cert.W01T041
+public import P11Cert.W01T042
+public import P11Cert.W01T043
+public import P11Cert.W01T044
+public import P11Cert.W01T045
+public import P11Cert.W01T046
+public import P11Cert.W01T047
+public import P11Cert.W01T048
+public import P11Cert.W01T049
+public import P11Cert.W01T050
+public import P11Cert.W01T051
+public import P11Cert.W01T052
+public import P11Cert.W01T053
+public import P11Cert.W01T054
+public import P11Cert.W01T055
+public import P11Cert.W01T056
+public import P11Cert.W01T057
+public import P11Cert.W01T058
+public import P11Cert.W01T059
+public import P11Cert.W01T060
+public import P11Cert.W01T061
+public import P11Cert.W01T062
+public import P11Cert.W01T063
+public import P11Cert.W01T064
+public import P11Cert.W01T065
+public import P11Cert.W01T066
+public import P11Cert.W01T067
+public import P11Cert.W01T068
+public import P11Cert.W01T069
+public import P11Cert.W01T070
+public import P11Cert.W01T071
+public import P11Cert.W01T072
+public import P11Cert.W01T073
+public import P11Cert.W01T074
+public import P11Cert.W01T075
+public import P11Cert.W01T076
+public import P11Cert.W01T077
+public import P11Cert.W01T078
+public import P11Cert.W01T079
+public import P11Cert.W01T080
+public import P11Cert.W01T081
+public import P11Cert.W01T082
+public import P11Cert.W01T083
+public import P11Cert.W01T084
+public import P11Cert.W01T085
+public import P11Cert.W01T086
+public import P11Cert.W01T087
+public import P11Cert.W01T088
+public import P11Cert.W01T089
+public import P11Cert.W01T090
+public import P11Cert.W01T091
+public import P11Cert.W01T092
+public import P11Cert.W01T093
+public import P11Cert.W01T094
+public import P11Cert.W01T095
+public import P11Cert.W01T096
+public import P11Cert.W01T097
+public import P11Cert.W01T098
+public import P11Cert.W01T099
+public import P11Cert.W01T100
+public import P11Cert.W01T101
+public import P11Cert.W01T102
+public import P11Cert.W01T103
+public import P11Cert.W01T104
+public import P11Cert.W01T105
+public import P11Cert.W01T106
+public import P11Cert.W01T107
+public import P11Cert.W01T108
+public import P11Cert.W01T109
+public import P11Cert.W01T110
+public import P11Cert.W01T111
+public import P11Cert.W01T112
+public import P11Cert.W01P000
+public import P11Cert.W01P001
+public import P11Cert.W01P002
+public import P11Cert.W01P003
+public import P11Cert.W01P004
+public import P11Cert.W01P005
+public import P11Cert.W01P006
+public import P11Cert.W01P007
+public import P11Cert.W01P008
+public import P11Cert.W01P009
+public import P11Cert.W01P010
+public import P11Cert.W01P011
+public import P11Cert.W01P012
+public import P11Cert.W01P013
+public import P11Cert.W01P014
+public import P11Cert.W01P015
+public import P11Cert.W01P016
+public import P11Cert.W01P017
+public import P11Cert.W01P018
+public import P11Cert.W01P019
+public import P11Cert.W01P020
+public import P11Cert.W01P021
+public import P11Cert.W01P022
+public import P11Cert.W01P023
+public import P11Cert.W01P024
+public import P11Cert.W01P025
+public import P11Cert.W01P026
+public import P11Cert.W01P027
+public import P11Cert.W01P028
+public import P11Cert.W01P029
+public import P11Cert.W01P030
+public import P11Cert.W01P031
+public import P11Cert.W01P032
+public import P11Cert.W01P033
+public import P11Cert.W01P034
+public import P11Cert.W01P035
+public import P11Cert.W01P036
+public import P11Cert.W01P037
+public import P11Cert.W01P038
+public import P11Cert.W01P039
+public import P11Cert.W01P040
+public import P11Cert.W01P041
+public import P11Cert.W01P042
+public import P11Cert.W01P043
+public import P11Cert.W01P044
+public import P11Cert.W01P045
+public import P11Cert.W01P046
+public import P11Cert.W01P047
+public import P11Cert.W01P048
+public import P11Cert.W01P049
+public import P11Cert.W01P050
+public import P11Cert.W01P051
+public import P11Cert.W01P052
+public import P11Cert.W01P053
+public import P11Cert.W01P054
+public import P11Cert.W01P055
+public import P11Cert.W01P056
+public import P11Cert.W01P057
+public import P11Cert.W01P058
+public import P11Cert.W01P059
+public import P11Cert.W01P060
+public import P11Cert.W01P061
+public import P11Cert.W01P062
+public import P11Cert.W01P063
+public import P11Cert.W01P064
+public import P11Cert.W01P065
+public import P11Cert.W01P066
+public import P11Cert.W01T113
+public import P11Cert.W01P067
+public import P11Cert.W01P068
+public import P11Cert.W01P069
+public import P11Cert.W01P070
+public import P11Cert.W01P071
+public import P11Cert.W01P072
+public import P11Cert.W01P073
+public import P11Cert.W01P074
+public import P11Cert.W01P075
+public import P11Cert.W01P076
+public import P11Cert.W01P077
+public import P11Cert.W01P078
+public import P11Cert.W01P079
+public import P11Cert.W01P080
+public import P11Cert.W01P081
+public import P11Cert.W01P082
+public import P11Cert.W01P083
+public import P11Cert.W01P084
+public import P11Cert.W01P085
+public import P11Cert.W01P086
+public import P11Cert.W01P087
+public import P11Cert.W01P088
+public import P11Cert.W01P089
+public import P11Cert.W01P090
+public import P11Cert.W01P091
+public import P11Cert.W01P092
+public import P11Cert.W01P093
+public import P11Cert.W01P094
+public import P11Cert.W01P095
+public import P11Cert.W01P096
+public import P11Cert.W01P097
+public import P11Cert.W01P098
+public import P11Cert.W01P099
+public import P11Cert.W01P100
+public import P11Cert.W01P101
+public import P11Cert.W01P102
+public import P11Cert.W01P103
+public import P11Cert.W01P104
+public import P11Cert.W01P105
+public import P11Cert.W01P106
+public import P11Cert.W01P107
+public import P11Cert.W01P108
+public import P11Cert.W01P109
+public import P11Cert.W01P110
+public import P11Cert.W01P111
+public import P11Cert.W01P112
+public import P11Cert.W01P113
+public import P11Cert.W01P114
+public import P11Cert.W01P115
+public import P11Cert.W01P116
+public import P11Cert.W01P117
+public import P11Cert.W01P118
+public import P11Cert.W01P119
+public import P11Cert.W01P120
+public import P11Cert.W01P121
+public import P11Cert.W01P122
+public import P11Cert.W01P123
+public import P11Cert.W01P124
+public import P11Cert.W01P125
+public import P11Cert.W01P126
+public import P11Cert.W01P127
+public import P11Cert.W01P128
+public import P11Cert.W01P129
+public import P11Cert.W01P130
+public import P11Cert.W01P131
+public import P11Cert.W01P132
+public import P11Cert.W01P133
+public import P11Cert.W01P134
+public import P11Cert.W01P135
+public import P11Cert.W01P136
+public import P11Cert.W01P137
+public import P11Cert.W01T114
+public import P11Cert.W01P138
+public import P11Cert.W01P139
+public import P11Cert.W01P140
+public import P11Cert.W01P141
+public import P11Cert.W01P142
+public import P11Cert.W01P143
+public import P11Cert.W01P144
+public import P11Cert.W01P145
+public import P11Cert.W01P146
+public import P11Cert.W01P147
+public import P11Cert.W01P148
+public import P11Cert.W01P149
+public import P11Cert.W01P150
+public import P11Cert.W01P151
+public import P11Cert.W01P152
+public import P11Cert.W01P153
+public import P11Cert.W01P154
+public import P11Cert.W01T115
+public import P11Cert.W01P155
+public import P11Cert.W01P156
+public import P11Cert.W01P157
+public import P11Cert.W01P158
+public import P11Cert.W01P159
+public import P11Cert.W01P160
+public import P11Cert.W01T116
+public import P11Cert.W01P161
+public import P11Cert.W01P162
+public import P11Cert.W01P163
+public import P11Cert.W01P164
+public import P11Cert.W01P165
+public import P11Cert.W01P166
+public import P11Cert.W01P167
+public import P11Cert.W01P168
+public import P11Cert.W01P169
+public import P11Cert.W01P170
+public import P11Cert.W01P171
+public import P11Cert.W01P172
+public import P11Cert.W01P173
+public import P11Cert.W01P174
+public import P11Cert.W01P175
+public import P11Cert.W01P176
+public import P11Cert.W01P177
+public import P11Cert.W01P178
+public import P11Cert.W01P179
+public import P11Cert.W01P180
+public import P11Cert.W01T117
+public import P11Cert.W01P181
+public import P11Cert.W01P182
+public import P11Cert.W01P183
+public import P11Cert.W01P184
+public import P11Cert.W01P185
+public import P11Cert.W01P186
+public import P11Cert.W01P187
+public import P11Cert.W01T118
+public import P11Cert.W01P188
+public import P11Cert.W01P189
+public import P11Cert.W01P190
+public import P11Cert.W01P191
+public import P11Cert.W01P192
+public import P11Cert.W01P193
+public import P11Cert.W01P194
+public import P11Cert.W01P195
+public import P11Cert.W01P196
+public import P11Cert.W01P197
+public import P11Cert.W01P198
+public import P11Cert.W01P199
+public import P11Cert.W01P200
+public import P11Cert.W01T119
+public import P11Cert.W01P201
+public import P11Cert.W01P202
+public import P11Cert.W01P203
+public import P11Cert.W01P204
+public import P11Cert.W01P205
+public import P11Cert.W01P206
+public import P11Cert.W01P207
+public import P11Cert.W01P208
+public import P11Cert.W01T120
+public import P11Cert.W01P209
+public import P11Cert.W01P210
+public import P11Cert.W01P211
+public import P11Cert.W01P212
+public import P11Cert.W01P213
+public import P11Cert.W01P214
+public import P11Cert.W01P215
+public import P11Cert.W01P216
+public import P11Cert.W01T121
+public import P11Cert.W01P217
+public import P11Cert.W01P218
+public import P11Cert.W01P219
+public import P11Cert.W01P220
+public import P11Cert.W01P221
+public import P11Cert.W01P222
+public import P11Cert.W01P223
+public import P11Cert.W01P224
+public import P11Cert.W01P225
+public import P11Cert.W01P226
+public import P11Cert.W01P227
+public import P11Cert.W01P228
+public import P11Cert.W01P229
+public import P11Cert.W01P230
+public import P11Cert.W01P231
+public import P11Cert.W01P232
+public import P11Cert.W01P233
+public import P11Cert.W01P234
+public import P11Cert.W01P235
+public import P11Cert.W01P236
+public import P11Cert.W01P237
+public import P11Cert.W01T122
+public import P11Cert.W01P238
+public import P11Cert.W01P239
+public import P11Cert.W01P240
+public import P11Cert.W01P241
+public import P11Cert.W01P242
+public import P11Cert.W01T123
+public import P11Cert.W01P243
+public import P11Cert.W01P244
+public import P11Cert.W01P245
+public import P11Cert.W01P246
+public import P11Cert.W01P247
+public import P11Cert.W01P248
+public import P11Cert.W01P249
+public import P11Cert.W01P250
+public import P11Cert.W01P251
+public import P11Cert.W01P252
+public import P11Cert.W01T124
+public import P11Cert.W01P253
+public import P11Cert.W01P254
+public import P11Cert.W01P255
+public import P11Cert.W01P256
+public import P11Cert.W01P257
+public import P11Cert.W01P258
+public import P11Cert.W01P259
+public import P11Cert.W01P260
+public import P11Cert.W01P261
+public import P11Cert.W01P262
+public import P11Cert.W01P263
+public import P11Cert.W01P264
+public import P11Cert.W01P265
+public import P11Cert.W01P266
+public import P11Cert.W01P267
+public import P11Cert.W01P268
+public import P11Cert.W01P269
+public import P11Cert.W01T125
+public import P11Cert.W01P270
+public import P11Cert.W01P271
+public import P11Cert.W01P272
+public import P11Cert.W01P273
+public import P11Cert.W01P274
+public import P11Cert.W01P275
+public import P11Cert.W01P276
+public import P11Cert.W01T126
+public import P11Cert.W01P277
+public import P11Cert.W01P278
+public import P11Cert.W01P279
+public import P11Cert.W01P280
+public import P11Cert.W01P281
+public import P11Cert.W01P282
+public import P11Cert.W01P283
+public import P11Cert.W01T127
+public import P11Cert.W01P284
+public import P11Cert.W01P285
+public import P11Cert.W01P286
+public import P11Cert.W01P287
+public import P11Cert.W01P288
+public import P11Cert.W01P289
+public import P11Cert.W01P290
+public import P11Cert.W01T128
+public import P11Cert.W01P291
+public import P11Cert.W01P292
+public import P11Cert.W01P293
+public import P11Cert.W01P294
+public import P11Cert.W01P295
+public import P11Cert.W01P296
+public import P11Cert.W01P297
+public import P11Cert.W01P298
+public import P11Cert.W01P299
+public import P11Cert.W01P300
+public import P11Cert.W01P301
+public import P11Cert.W01P302
+public import P11Cert.W01T129
+public import P11Cert.W01P303
+public import P11Cert.W01P304
+public import P11Cert.W01P305
+public import P11Cert.W01P306
+public import P11Cert.W01P307
+public import P11Cert.W01T130
+public import P11Cert.W01P308
+public import P11Cert.W01P309
+public import P11Cert.W01P310
+public import P11Cert.W01P311
+public import P11Cert.W01T131
+public import P11Cert.W01P312
+public import P11Cert.W01P313
+public import P11Cert.W01P314
+public import P11Cert.W01P315
+public import P11Cert.W01P316
+public import P11Cert.W01P317
+public import P11Cert.W01P318
+public import P11Cert.W01T132
+public import P11Cert.W01P319
+public import P11Cert.W01P320
+public import P11Cert.W01P321
+public import P11Cert.W01P322
+public import P11Cert.W01P323
+public import P11Cert.W01P324
+public import P11Cert.W01P325
+public import P11Cert.W01T133
+public import P11Cert.W01P326
+public import P11Cert.W01P327
+public import P11Cert.W01P328
+public import P11Cert.W01P329
+public import P11Cert.W01P330
+public import P11Cert.W01P331
+public import P11Cert.W01P332
+public import P11Cert.W01T134
+public import P11Cert.W01P333
+public import P11Cert.W01P334
+public import P11Cert.W01P335
+public import P11Cert.W01P336
+public import P11Cert.W01T135
+public import P11Cert.W01P337
+public import P11Cert.W01P338
+public import P11Cert.W01P339
+public import P11Cert.W01T136
+public import P11Cert.W01P340
+public import P11Cert.W01P341
+public import P11Cert.W01P342
+public import P11Cert.W01T137
+public import P11Cert.W01P343
+public import P11Cert.W01P344
+public import P11Cert.W01P345
+public import P11Cert.W01P346
+public import P11Cert.W01T138
+public import P11Cert.W01P347
+public import P11Cert.W01P348
+public import P11Cert.W01P349
+public import P11Cert.W01P350
+public import P11Cert.W01P351
+public import P11Cert.W01T139
+public import P11Cert.W01P352
+public import P11Cert.W01P353
+public import P11Cert.W01P354
+public import P11Cert.W01T140
+public import P11Cert.W01P355
+public import P11Cert.W01P356
+public import P11Cert.W01P357
+public import P11Cert.W01P358
+public import P11Cert.W01P359
+public import P11Cert.W01P360
+public import P11Cert.W01P361
+public import P11Cert.W01P362
+public import P11Cert.W01T141
+public import P11Cert.W01P363
+public import P11Cert.W01P364
+public import P11Cert.W01P365
+public import P11Cert.W01P366
+public import P11Cert.W01T142
+public import P11Cert.W01P367
+public import P11Cert.W01P368
+public import P11Cert.W01P369
+public import P11Cert.W01P370
+public import P11Cert.W01P371
+public import P11Cert.W01P372
+public import P11Cert.W01P373
+public import P11Cert.W01T143
+public import P11Cert.W01P374
+public import P11Cert.W01P375
+public import P11Cert.W01P376
+public import P11Cert.W01P377
+public import P11Cert.W01P378
+public import P11Cert.W01T144
+public import P11Cert.W01P379
+public import P11Cert.W01P380
+public import P11Cert.W01P381
+public import P11Cert.W01T145
+public import P11Cert.W01P382
+public import P11Cert.W01P383
+public import P11Cert.W01P384
+public import P11Cert.W01T146
+public import P11Cert.W01P385
+public import P11Cert.W01P386
+public import P11Cert.W01P387
+public import P11Cert.W01T147
+public import P11Cert.W01P388
+public import P11Cert.W01P389
+public import P11Cert.W01P390
+public import P11Cert.W01P391
+public import P11Cert.W01P392
+public import P11Cert.W01T148
+public import P11Cert.W01P393
+public import P11Cert.W01P394
+public import P11Cert.W01P395
+public import P11Cert.W01T149
+public import P11Cert.W01P396
+public import P11Cert.W01P397
+public import P11Cert.W01P398
+public import P11Cert.W01T150
+public import P11Cert.W01P399
+public import P11Cert.W01P400
+public import P11Cert.W01P401
+public import P11Cert.W01T151
+public import P11Cert.W01P402
+public import P11Cert.W01P403
+public import P11Cert.W01P404
+public import P11Cert.W01T152
+public import P11Cert.W01P405
+public import P11Cert.W01P406
+public import P11Cert.W01P407
+public import P11Cert.W01T153
+public import P11Cert.W01P408
+public import P11Cert.W01P409
+public import P11Cert.W01P410
+public import P11Cert.W01T154
+public import P11Cert.W01P411
+public import P11Cert.W01P412
+public import P11Cert.W01P413
+public import P11Cert.W01T155
+public import P11Cert.W01P414
+public import P11Cert.W01P415
+public import P11Cert.W01P416
+public import P11Cert.W01T156
+public import P11Cert.W01P417
+public import P11Cert.W01P418
+public import P11Cert.W01P419
+public import P11Cert.W01T157
+public import P11Cert.W01P420
+public import P11Cert.W01P421
+public import P11Cert.W01P422
+public import P11Cert.W01P423
+public import P11Cert.W01P424
+public import P11Cert.W01P425
+public import P11Cert.W01T158
+public import P11Cert.W01P426
+public import P11Cert.W01P427
+public import P11Cert.W01P428
+public import P11Cert.W01P429
+public import P11Cert.W01T159
+public import P11Cert.W01P430
+public import P11Cert.W01P431
+public import P11Cert.W01P432
+public import P11Cert.W01P433
+public import P11Cert.W01P434
+public import P11Cert.W01T160
+public import P11Cert.W01P435
+public import P11Cert.W01P436
+public import P11Cert.W01P437
+public import P11Cert.W01P438
+public import P11Cert.W01P439
+public import P11Cert.W01T161
+public import P11Cert.W01P440
+public import P11Cert.W01P441
+public import P11Cert.W01T162
+public import P11Cert.W01P442
+public import P11Cert.W01P443
+public import P11Cert.W01P444
+public import P11Cert.W01T163
+public import P11Cert.W01P445
+public import P11Cert.W01P446
+public import P11Cert.W01P447
+public import P11Cert.W01T164
+public import P11Cert.W01P448
+public import P11Cert.W01P449
+public import P11Cert.W01P450
+public import P11Cert.W01T165
+public import P11Cert.W01P451
+public import P11Cert.W01P452
+public import P11Cert.W01P453
+public import P11Cert.W01P454
+public import P11Cert.W01T166
+public import P11Cert.W01P455
+public import P11Cert.W01P456
+public import P11Cert.W01P457
+public import P11Cert.W01T167
+public import P11Cert.W01P458
+public import P11Cert.W01P459
+public import P11Cert.W01P460
+public import P11Cert.W01T168
+public import P11Cert.W01P461
+public import P11Cert.W01P462
+public import P11Cert.W01P463
+public import P11Cert.W01T169
+public import P11Cert.W02P000
+public import P11Cert.W02P001
+public import P11Cert.W02P002
+public import P11Cert.W02P003
+public import P11Cert.W02P004
+public import P11Cert.W02T000
+public import P11Cert.W02P005
+public import P11Cert.W02P006
+public import P11Cert.W02P007
+public import P11Cert.W02P008
+public import P11Cert.W02P009
+public import P11Cert.W02P010
+public import P11Cert.W02P011
+public import P11Cert.W02P012
+public import P11Cert.W02P013
+public import P11Cert.W02P014
+public import P11Cert.W02P015
+public import P11Cert.W02P016
+public import P11Cert.W02T001
+public import P11Cert.W02P017
+public import P11Cert.W02P018
+public import P11Cert.W02P019
+public import P11Cert.W02P020
+public import P11Cert.W02P021
+public import P11Cert.W02P022
+public import P11Cert.W02P023
+public import P11Cert.W02P024
+public import P11Cert.W02P025
+public import P11Cert.W02P026
+public import P11Cert.W02P027
+public import P11Cert.W02P028
+public import P11Cert.W02P029
+public import P11Cert.W02P030
+public import P11Cert.W02T002
+public import P11Cert.W02P031
+public import P11Cert.W02P032
+public import P11Cert.W02P033
+public import P11Cert.W02P034
+public import P11Cert.W02P035
+public import P11Cert.W02P036
+public import P11Cert.W02P037
+public import P11Cert.W02P038
+public import P11Cert.W02T003
+public import P11Cert.W02P039
+public import P11Cert.W02P040
+public import P11Cert.W02P041
+public import P11Cert.W02P042
+public import P11Cert.W02P043
+public import P11Cert.W02P044
+public import P11Cert.W02P045
+public import P11Cert.W02P046
+public import P11Cert.W02P047
+public import P11Cert.W02T004
+public import P11Cert.W02P048
+public import P11Cert.W02P049
+public import P11Cert.W02P050
+public import P11Cert.W02P051
+public import P11Cert.W02P052
+public import P11Cert.W02P053
+public import P11Cert.W02P054
+public import P11Cert.W02P055
+public import P11Cert.W02P056
+public import P11Cert.W02P057
+public import P11Cert.W02T005
+public import P11Cert.W02P058
+public import P11Cert.W02P059
+public import P11Cert.W02P060
+public import P11Cert.W02P061
+public import P11Cert.W02P062
+public import P11Cert.W02P063
+public import P11Cert.W02P064
+public import P11Cert.W02P065
+public import P11Cert.W02T006
+public import P11Cert.W02P066
+public import P11Cert.W02P067
+public import P11Cert.W02P068
+public import P11Cert.W02P069
+public import P11Cert.W02P070
+public import P11Cert.W02P071
+public import P11Cert.W02P072
+public import P11Cert.W02P073
+public import P11Cert.W02P074
+public import P11Cert.W02P075
+public import P11Cert.W02P076
+public import P11Cert.W02P077
+public import P11Cert.W02P078
+public import P11Cert.W02P079
+public import P11Cert.W02P080
+public import P11Cert.W02P081
+public import P11Cert.W02P082
+public import P11Cert.W02T007
+public import P11Cert.W02P083
+public import P11Cert.W02P084
+public import P11Cert.W02P085
+public import P11Cert.W02P086
+public import P11Cert.W02P087
+public import P11Cert.W02P088
+public import P11Cert.W02T008
+public import P11Cert.W03P000
+public import P11Cert.W03P001
+public import P11Cert.W03P002
+public import P11Cert.W03P003
+public import P11Cert.W03P004
+public import P11Cert.W03P005
+public import P11Cert.W03P006
+public import P11Cert.W03P007
+public import P11Cert.W03P008
+public import P11Cert.W03P009
+public import P11Cert.W03P010
+public import P11Cert.W03P011
+public import P11Cert.W03P012
+public import P11Cert.W03P013
+public import P11Cert.W03P014
+public import P11Cert.W03P015
+public import P11Cert.W03P016
+public import P11Cert.W03P017
+public import P11Cert.W03P018
+public import P11Cert.W03P019
+public import P11Cert.W03P020
+public import P11Cert.W03P021
+public import P11Cert.W03P022
+public import P11Cert.W03P023
+public import P11Cert.W03P024
+public import P11Cert.W03P025
+public import P11Cert.W03P026
+public import P11Cert.W03P027
+public import P11Cert.W03P028
+public import P11Cert.W03P029
+public import P11Cert.W03P030
+public import P11Cert.W03P031
+public import P11Cert.W03P032
+public import P11Cert.W03P033
+public import P11Cert.W03P034
+public import P11Cert.W03P035
+public import P11Cert.W03P036
+public import P11Cert.W03P037
+public import P11Cert.W03P038
+public import P11Cert.W03P039
+public import P11Cert.W03P040
+public import P11Cert.W03P041
+public import P11Cert.W03P042
+public import P11Cert.W03P043
+public import P11Cert.W03T000
+public import P11Cert.W03P044
+public import P11Cert.W03P045
+public import P11Cert.W03P046
+public import P11Cert.W03P047
+public import P11Cert.W03P048
+public import P11Cert.W03P049
+public import P11Cert.W03P050
+public import P11Cert.W03P051
+public import P11Cert.W03P052
+public import P11Cert.W03P053
+public import P11Cert.W03P054
+public import P11Cert.W03P055
+public import P11Cert.W03P056
+public import P11Cert.W03P057
+public import P11Cert.W03P058
+public import P11Cert.W03P059
+public import P11Cert.W03P060
+public import P11Cert.W03P061
+public import P11Cert.W03P062
+public import P11Cert.W03P063
+public import P11Cert.W03P064
+public import P11Cert.W03P065
+public import P11Cert.W03P066
+public import P11Cert.W03P067
+public import P11Cert.W03P068
+public import P11Cert.W03P069
+public import P11Cert.W03P070
+public import P11Cert.W03P071
+public import P11Cert.W03P072
+public import P11Cert.W03P073
+public import P11Cert.W03P074
+public import P11Cert.W03P075
+public import P11Cert.W03P076
+public import P11Cert.W03P077
+public import P11Cert.W03P078
+public import P11Cert.W03P079
+public import P11Cert.W03P080
+public import P11Cert.W03P081
+public import P11Cert.W03P082
+public import P11Cert.W03P083
+public import P11Cert.W03P084
+public import P11Cert.W03P085
+public import P11Cert.W03P086
+public import P11Cert.W03P087
+public import P11Cert.W03P088
+public import P11Cert.W03P089
+public import P11Cert.W03P090
+public import P11Cert.W03P091
+public import P11Cert.W03P092
+public import P11Cert.W03P093
+public import P11Cert.W03P094
+public import P11Cert.W03P095
+public import P11Cert.W03P096
+public import P11Cert.W03P097
+public import P11Cert.W03P098
+public import P11Cert.W03P099
+public import P11Cert.W03P100
+public import P11Cert.W03P101
+public import P11Cert.W03P102
+public import P11Cert.W03P103
+public import P11Cert.W03P104
+public import P11Cert.W03P105
+public import P11Cert.W03P106
+public import P11Cert.W03P107
+public import P11Cert.W03P108
+public import P11Cert.W03P109
+public import P11Cert.W03P110
+public import P11Cert.W03P111
+public import P11Cert.W03P112
+public import P11Cert.W03P113
+public import P11Cert.W03P114
+public import P11Cert.W03P115
+public import P11Cert.W03P116
+public import P11Cert.W03P117
+public import P11Cert.W03U000
+public import P11Cert.W03T001
+public import P11Cert.W03P118
+public import P11Cert.W03P119
+public import P11Cert.W03P120
+public import P11Cert.W03P121
+public import P11Cert.W03P122
+public import P11Cert.W03P123
+public import P11Cert.W03P124
+public import P11Cert.W03P125
+public import P11Cert.W03P126
+public import P11Cert.W03P127
+public import P11Cert.W03P128
+public import P11Cert.W03P129
+public import P11Cert.W03P130
+public import P11Cert.W03P131
+public import P11Cert.W03P132
+public import P11Cert.W03P133
+public import P11Cert.W03P134
+public import P11Cert.W03P135
+public import P11Cert.W03P136
+public import P11Cert.W03P137
+public import P11Cert.W03P138
+public import P11Cert.W03P139
+public import P11Cert.W03P140
+public import P11Cert.W03P141
+public import P11Cert.W03P142
+public import P11Cert.W03P143
+public import P11Cert.W03P144
+public import P11Cert.W03P145
+public import P11Cert.W03P146
+public import P11Cert.W03P147
+public import P11Cert.W03P148
+public import P11Cert.W03P149
+public import P11Cert.W03P150
+public import P11Cert.W03P151
+public import P11Cert.W03P152
+public import P11Cert.W03P153
+public import P11Cert.W03P154
+public import P11Cert.W03P155
+public import P11Cert.W03P156
+public import P11Cert.W03P157
+public import P11Cert.W03P158
+public import P11Cert.W03P159
+public import P11Cert.W03P160
+public import P11Cert.W03P161
+public import P11Cert.W03P162
+public import P11Cert.W03P163
+public import P11Cert.W03P164
+public import P11Cert.W03P165
+public import P11Cert.W03P166
+public import P11Cert.W03P167
+public import P11Cert.W03P168
+public import P11Cert.W03P169
+public import P11Cert.W03P170
+public import P11Cert.W03P171
+public import P11Cert.W03P172
+public import P11Cert.W03P173
+public import P11Cert.W03P174
+public import P11Cert.W03P175
+public import P11Cert.W03P176
+public import P11Cert.W03P177
+public import P11Cert.W03P178
+public import P11Cert.W03P179
+public import P11Cert.W03P180
+public import P11Cert.W03P181
+public import P11Cert.W03P182
+public import P11Cert.W03P183
+public import P11Cert.W03P184
+public import P11Cert.W03P185
+public import P11Cert.W03P186
+public import P11Cert.W03P187
+public import P11Cert.W03P188
+public import P11Cert.W03P189
+public import P11Cert.W03P190
+public import P11Cert.W03P191
+public import P11Cert.W03P192
+public import P11Cert.W03P193
+public import P11Cert.W03P194
+public import P11Cert.W03P195
+public import P11Cert.W03P196
+public import P11Cert.W03P197
+public import P11Cert.W03P198
+public import P11Cert.W03P199
+public import P11Cert.W03P200
+public import P11Cert.W03P201
+public import P11Cert.W03P202
+public import P11Cert.W03P203
+public import P11Cert.W03P204
+public import P11Cert.W03P205
+public import P11Cert.W03P206
+public import P11Cert.W03P207
+public import P11Cert.W03P208
+public import P11Cert.W03P209
+public import P11Cert.W03P210
+public import P11Cert.W03P211
+public import P11Cert.W03P212
+public import P11Cert.W03P213
+public import P11Cert.W03P214
+public import P11Cert.W03P215
+public import P11Cert.W03P216
+public import P11Cert.W03P217
+public import P11Cert.W03P218
+public import P11Cert.W03P219
+public import P11Cert.W03P220
+public import P11Cert.W03P221
+public import P11Cert.W03P222
+public import P11Cert.W03P223
+public import P11Cert.W03P224
+public import P11Cert.W03P225
+public import P11Cert.W03P226
+public import P11Cert.W03P227
+public import P11Cert.W03P228
+public import P11Cert.W03P229
+public import P11Cert.W03P230
+public import P11Cert.W03P231
+public import P11Cert.W03P232
+public import P11Cert.W03P233
+public import P11Cert.W03P234
+public import P11Cert.W03P235
+public import P11Cert.W03P236
+public import P11Cert.W03P237
+public import P11Cert.W03P238
+public import P11Cert.W03P239
+public import P11Cert.W03P240
+public import P11Cert.W03P241
+public import P11Cert.W03P242
+public import P11Cert.W03P243
+public import P11Cert.W03P244
+public import P11Cert.W03P245
+public import P11Cert.W03P246
+public import P11Cert.W03P247
+public import P11Cert.W03P248
+public import P11Cert.W03P249
+public import P11Cert.W03P250
+public import P11Cert.W03P251
+public import P11Cert.W03P252
+public import P11Cert.W03P253
+public import P11Cert.W03P254
+public import P11Cert.W03P255
+public import P11Cert.W03P256
+public import P11Cert.W03P257
+public import P11Cert.W03P258
+public import P11Cert.W03P259
+public import P11Cert.W03P260
+public import P11Cert.W03P261
+public import P11Cert.W03P262
+public import P11Cert.W03P263
+public import P11Cert.W03P264
+public import P11Cert.W03P265
+public import P11Cert.W03P266
+public import P11Cert.W03P267
+public import P11Cert.W03P268
+public import P11Cert.W03P269
+public import P11Cert.W03P270
+public import P11Cert.W03P271
+public import P11Cert.W03P272
+public import P11Cert.W03P273
+public import P11Cert.W03P274
+public import P11Cert.W03P275
+public import P11Cert.W03P276
+public import P11Cert.W03P277
+public import P11Cert.W03P278
+public import P11Cert.W03P279
+public import P11Cert.W03P280
+public import P11Cert.W03P281
+public import P11Cert.W03P282
+public import P11Cert.W03P283
+public import P11Cert.W03P284
+public import P11Cert.W03P285
+public import P11Cert.W03P286
+public import P11Cert.W03P287
+public import P11Cert.W03P288
+public import P11Cert.W03P289
+public import P11Cert.W03P290
+public import P11Cert.W03P291
+public import P11Cert.W03P292
+public import P11Cert.W03P293
+public import P11Cert.W03P294
+public import P11Cert.W03P295
+public import P11Cert.W03P296
+public import P11Cert.W03P297
+public import P11Cert.W03P298
+public import P11Cert.W03P299
+public import P11Cert.W03P300
+public import P11Cert.W03P301
+public import P11Cert.W03P302
+public import P11Cert.W03P303
+public import P11Cert.W03P304
+public import P11Cert.W03P305
+public import P11Cert.W03P306
+public import P11Cert.W03P307
+public import P11Cert.W03P308
+public import P11Cert.W03P309
+public import P11Cert.W03P310
+public import P11Cert.W03P311
+public import P11Cert.W03P312
+public import P11Cert.W03P313
+public import P11Cert.W03P314
+public import P11Cert.W03P315
+public import P11Cert.W03P316
+public import P11Cert.W03P317
+public import P11Cert.W03P318
+public import P11Cert.W03P319
+public import P11Cert.W03P320
+public import P11Cert.W03P321
+public import P11Cert.W03P322
+public import P11Cert.W03P323
+public import P11Cert.W03P324
+public import P11Cert.W03P325
+public import P11Cert.W03P326
+public import P11Cert.W03P327
+public import P11Cert.W03P328
+public import P11Cert.W03P329
+public import P11Cert.W03P330
+public import P11Cert.W03P331
+public import P11Cert.W03P332
+public import P11Cert.W03P333
+public import P11Cert.W03P334
+public import P11Cert.W03P335
+public import P11Cert.W03P336
+public import P11Cert.W03P337
+public import P11Cert.W03P338
+public import P11Cert.W03P339
+public import P11Cert.W03P340
+public import P11Cert.W03P341
+public import P11Cert.W03P342
+public import P11Cert.W03P343
+public import P11Cert.W03P344
+public import P11Cert.W03P345
+public import P11Cert.W03P346
+public import P11Cert.W03P347
+public import P11Cert.W03P348
+public import P11Cert.W03P349
+public import P11Cert.W03P350
+public import P11Cert.W03P351
+public import P11Cert.W03P352
+public import P11Cert.W03P353
+public import P11Cert.W03P354
+public import P11Cert.W03P355
+public import P11Cert.W03P356
+public import P11Cert.W03P357
+public import P11Cert.W03P358
+public import P11Cert.W03P359
+public import P11Cert.W03P360
+public import P11Cert.W03P361
+public import P11Cert.W03P362
+public import P11Cert.W03P363
+public import P11Cert.W03P364
+public import P11Cert.W03P365
+public import P11Cert.W03P366
+public import P11Cert.W03P367
+public import P11Cert.W03P368
+public import P11Cert.W03P369
+public import P11Cert.W03P370
+public import P11Cert.W03P371
+public import P11Cert.W03P372
+public import P11Cert.W03P373
+public import P11Cert.W03P374
+public import P11Cert.W03P375
+public import P11Cert.W03P376
+public import P11Cert.W03P377
+public import P11Cert.W03P378
+public import P11Cert.W03P379
+public import P11Cert.W03P380
+public import P11Cert.W03P381
+public import P11Cert.W03P382
+public import P11Cert.W03P383
+public import P11Cert.W03P384
+public import P11Cert.W03P385
+public import P11Cert.W03P386
+public import P11Cert.W03P387
+public import P11Cert.W03P388
+public import P11Cert.W03P389
+public import P11Cert.W03P390
+public import P11Cert.W03P391
+public import P11Cert.W03P392
+public import P11Cert.W03P393
+public import P11Cert.W03P394
+public import P11Cert.W03P395
+public import P11Cert.W03P396
+public import P11Cert.W03P397
+public import P11Cert.W03P398
+public import P11Cert.W03P399
+public import P11Cert.W03P400
+public import P11Cert.W03P401
+public import P11Cert.W03P402
+public import P11Cert.W03P403
+public import P11Cert.W03P404
+public import P11Cert.W03P405
+public import P11Cert.W03P406
+public import P11Cert.W03P407
+public import P11Cert.W03P408
+public import P11Cert.W03P409
+public import P11Cert.W03P410
+public import P11Cert.W03P411
+public import P11Cert.W03P412
+public import P11Cert.W03P413
+public import P11Cert.W03P414
+public import P11Cert.W03P415
+public import P11Cert.W03P416
+public import P11Cert.W03P417
+public import P11Cert.W03P418
+public import P11Cert.W03P419
+public import P11Cert.W03P420
+public import P11Cert.W03P421
+public import P11Cert.W03P422
+public import P11Cert.W03P423
+public import P11Cert.W03P424
+public import P11Cert.W03P425
+public import P11Cert.W03P426
+public import P11Cert.W03P427
+public import P11Cert.W03P428
+public import P11Cert.W03P429
+public import P11Cert.W03P430
+public import P11Cert.W03P431
+public import P11Cert.W03P432
+public import P11Cert.W03P433
+public import P11Cert.W03U001
+public import P11Cert.W03U002
+public import P11Cert.W03U003
+public import P11Cert.W03U004
+public import P11Cert.W03U005
+public import P11Cert.W03U006
+public import P11Cert.W03U007
+public import P11Cert.W03U008
+public import P11Cert.W03U009
+public import P11Cert.W03T002
+public import P11Cert.W03P434
+public import P11Cert.W03P435
+public import P11Cert.W03P436
+public import P11Cert.W03P437
+public import P11Cert.W03P438
+public import P11Cert.W03P439
+public import P11Cert.W03P440
+public import P11Cert.W03P441
+public import P11Cert.W03P442
+public import P11Cert.W03P443
+public import P11Cert.W03P444
+public import P11Cert.W03P445
+public import P11Cert.W03P446
+public import P11Cert.W03P447
+public import P11Cert.W03P448
+public import P11Cert.W03P449
+public import P11Cert.W03P450
+public import P11Cert.W03P451
+public import P11Cert.W03P452
+public import P11Cert.W03P453
+public import P11Cert.W03P454
+public import P11Cert.W03P455
+public import P11Cert.W03P456
+public import P11Cert.W03P457
+public import P11Cert.W03P458
+public import P11Cert.W03P459
+public import P11Cert.W03P460
+public import P11Cert.W03P461
+public import P11Cert.W03P462
+public import P11Cert.W03P463
+public import P11Cert.W03P464
+public import P11Cert.W03P465
+public import P11Cert.W03P466
+public import P11Cert.W03P467
+public import P11Cert.W03P468
+public import P11Cert.W03P469
+public import P11Cert.W03P470
+public import P11Cert.W03P471
+public import P11Cert.W03P472
+public import P11Cert.W03P473
+public import P11Cert.W03P474
+public import P11Cert.W03P475
+public import P11Cert.W03P476
+public import P11Cert.W03P477
+public import P11Cert.W03P478
+public import P11Cert.W03P479
+public import P11Cert.W03P480
+public import P11Cert.W03P481
+public import P11Cert.W03T003
+public import P11Cert.W03P482
+public import P11Cert.W03P483
+public import P11Cert.W03P484
+public import P11Cert.W03P485
+public import P11Cert.W03P486
+public import P11Cert.W03P487
+public import P11Cert.W03P488
+public import P11Cert.W03P489
+public import P11Cert.W03P490
+public import P11Cert.W03P491
+public import P11Cert.W03P492
+public import P11Cert.W03P493
+public import P11Cert.W03P494
+public import P11Cert.W03P495
+public import P11Cert.W03P496
+public import P11Cert.W03P497
+public import P11Cert.W03P498
+public import P11Cert.W03P499
+public import P11Cert.W03P500
+public import P11Cert.W03P501
+public import P11Cert.W03P502
+public import P11Cert.W03P503
+public import P11Cert.W03P504
+public import P11Cert.W03P505
+public import P11Cert.W03P506
+public import P11Cert.W03P507
+public import P11Cert.W03P508
+public import P11Cert.W03P509
+public import P11Cert.W03P510
+public import P11Cert.W03P511
+public import P11Cert.W03P512
+public import P11Cert.W03P513
+public import P11Cert.W03P514
+public import P11Cert.W03P515
+public import P11Cert.W03P516
+public import P11Cert.W03P517
+public import P11Cert.W03P518
+public import P11Cert.W03P519
+public import P11Cert.W03P520
+public import P11Cert.W03P521
+public import P11Cert.W03P522
+public import P11Cert.W03P523
+public import P11Cert.W03P524
+public import P11Cert.W03P525
+public import P11Cert.W03P526
+public import P11Cert.W03P527
+public import P11Cert.W03P528
+public import P11Cert.W03P529
+public import P11Cert.W03P530
+public import P11Cert.W03P531
+public import P11Cert.W03P532
+public import P11Cert.W03P533
+public import P11Cert.W03P534
+public import P11Cert.W03P535
+public import P11Cert.W03P536
+public import P11Cert.W03P537
+public import P11Cert.W03P538
+public import P11Cert.W03P539
+public import P11Cert.W03P540
+public import P11Cert.W03P541
+public import P11Cert.W03P542
+public import P11Cert.W03P543
+public import P11Cert.W03P544
+public import P11Cert.W03P545
+public import P11Cert.W03P546
+public import P11Cert.W03P547
+public import P11Cert.W03P548
+public import P11Cert.W03P549
+public import P11Cert.W03P550
+public import P11Cert.W03P551
+public import P11Cert.W03P552
+public import P11Cert.W03P553
+public import P11Cert.W03P554
+public import P11Cert.W03P555
+public import P11Cert.W03U010
+public import P11Cert.W03U011
+public import P11Cert.W03T004
+public import P11Cert.W03P556
+public import P11Cert.W03P557
+public import P11Cert.W03P558
+public import P11Cert.W03P559
+public import P11Cert.W03P560
+public import P11Cert.W03P561
+public import P11Cert.W03P562
+public import P11Cert.W03P563
+public import P11Cert.W03P564
+public import P11Cert.W03P565
+public import P11Cert.W03P566
+public import P11Cert.W03P567
+public import P11Cert.W03P568
+public import P11Cert.W03P569
+public import P11Cert.W03P570
+public import P11Cert.W03P571
+public import P11Cert.W03P572
+public import P11Cert.W03P573
+public import P11Cert.W03P574
+public import P11Cert.W03P575
+public import P11Cert.W03P576
+public import P11Cert.W03P577
+public import P11Cert.W03P578
+public import P11Cert.W03P579
+public import P11Cert.W03P580
+public import P11Cert.W03P581
+public import P11Cert.W03P582
+public import P11Cert.W03P583
+public import P11Cert.W03P584
+public import P11Cert.W03P585
+public import P11Cert.W03P586
+public import P11Cert.W03P587
+public import P11Cert.W03P588
+public import P11Cert.W03P589
+public import P11Cert.W03P590
+public import P11Cert.W03P591
+public import P11Cert.W03P592
+public import P11Cert.W03P593
+public import P11Cert.W03P594
+public import P11Cert.W03P595
+public import P11Cert.W03P596
+public import P11Cert.W03P597
+public import P11Cert.W03P598
+public import P11Cert.W03P599
+public import P11Cert.W03P600
+public import P11Cert.W03P601
+public import P11Cert.W03P602
+public import P11Cert.W03P603
+public import P11Cert.W03P604
+public import P11Cert.W03P605
+public import P11Cert.W03P606
+public import P11Cert.W03P607
+public import P11Cert.W03P608
+public import P11Cert.W03P609
+public import P11Cert.W03P610
+public import P11Cert.W03P611
+public import P11Cert.W03P612
+public import P11Cert.W03P613
+public import P11Cert.W03P614
+public import P11Cert.W03P615
+public import P11Cert.W03P616
+public import P11Cert.W03P617
+public import P11Cert.W03P618
+public import P11Cert.W03P619
+public import P11Cert.W03P620
+public import P11Cert.W03P621
+public import P11Cert.W03P622
+public import P11Cert.W03P623
+public import P11Cert.W03P624
+public import P11Cert.W03P625
+public import P11Cert.W03P626
+public import P11Cert.W03P627
+public import P11Cert.W03P628
+public import P11Cert.W03P629
+public import P11Cert.W03P630
+public import P11Cert.W03P631
+public import P11Cert.W03P632
+public import P11Cert.W03P633
+public import P11Cert.W03P634
+public import P11Cert.W03P635
+public import P11Cert.W03P636
+public import P11Cert.W03P637
+public import P11Cert.W03P638
+public import P11Cert.W03P639
+public import P11Cert.W03P640
+public import P11Cert.W03P641
+public import P11Cert.W03P642
+public import P11Cert.W03P643
+public import P11Cert.W03P644
+public import P11Cert.W03P645
+public import P11Cert.W03P646
+public import P11Cert.W03P647
+public import P11Cert.W03P648
+public import P11Cert.W03P649
+public import P11Cert.W03P650
+public import P11Cert.W03P651
+public import P11Cert.W03P652
+public import P11Cert.W03P653
+public import P11Cert.W03P654
+public import P11Cert.W03P655
+public import P11Cert.W03P656
+public import P11Cert.W03P657
+public import P11Cert.W03P658
+public import P11Cert.W03P659
+public import P11Cert.W03P660
+public import P11Cert.W03P661
+public import P11Cert.W03P662
+public import P11Cert.W03P663
+public import P11Cert.W03P664
+public import P11Cert.W03P665
+public import P11Cert.W03P666
+public import P11Cert.W03P667
+public import P11Cert.W03P668
+public import P11Cert.W03P669
+public import P11Cert.W03P670
+public import P11Cert.W03P671
+public import P11Cert.W03P672
+public import P11Cert.W03P673
+public import P11Cert.W03P674
+public import P11Cert.W03P675
+public import P11Cert.W03P676
+public import P11Cert.W03P677
+public import P11Cert.W03P678
+public import P11Cert.W03P679
+public import P11Cert.W03P680
+public import P11Cert.W03P681
+public import P11Cert.W03P682
+public import P11Cert.W03P683
+public import P11Cert.W03P684
+public import P11Cert.W03P685
+public import P11Cert.W03P686
+public import P11Cert.W03P687
+public import P11Cert.W03P688
+public import P11Cert.W03P689
+public import P11Cert.W03P690
+public import P11Cert.W03P691
+public import P11Cert.W03P692
+public import P11Cert.W03P693
+public import P11Cert.W03P694
+public import P11Cert.W03P695
+public import P11Cert.W03P696
+public import P11Cert.W03P697
+public import P11Cert.W03P698
+public import P11Cert.W03P699
+public import P11Cert.W03P700
+public import P11Cert.W03P701
+public import P11Cert.W03P702
+public import P11Cert.W03P703
+public import P11Cert.W03P704
+public import P11Cert.W03P705
+public import P11Cert.W03P706
+public import P11Cert.W03P707
+public import P11Cert.W03P708
+public import P11Cert.W03P709
+public import P11Cert.W03P710
+public import P11Cert.W03P711
+public import P11Cert.W03P712
+public import P11Cert.W03P713
+public import P11Cert.W03P714
+public import P11Cert.W03P715
+public import P11Cert.W03P716
+public import P11Cert.W03P717
+public import P11Cert.W03P718
+public import P11Cert.W03P719
+public import P11Cert.W03P720
+public import P11Cert.W03P721
+public import P11Cert.W03P722
+public import P11Cert.W03P723
+public import P11Cert.W03P724
+public import P11Cert.W03P725
+public import P11Cert.W03P726
+public import P11Cert.W03P727
+public import P11Cert.W03P728
+public import P11Cert.W03P729
+public import P11Cert.W03P730
+public import P11Cert.W03P731
+public import P11Cert.W03P732
+public import P11Cert.W03P733
+public import P11Cert.W03P734
+public import P11Cert.W03P735
+public import P11Cert.W03P736
+public import P11Cert.W03P737
+public import P11Cert.W03P738
+public import P11Cert.W03P739
+public import P11Cert.W03P740
+public import P11Cert.W03P741
+public import P11Cert.W03P742
+public import P11Cert.W03P743
+public import P11Cert.W03P744
+public import P11Cert.W03P745
+public import P11Cert.W03P746
+public import P11Cert.W03P747
+public import P11Cert.W03P748
+public import P11Cert.W03P749
+public import P11Cert.W03P750
+public import P11Cert.W03P751
+public import P11Cert.W03P752
+public import P11Cert.W03P753
+public import P11Cert.W03P754
+public import P11Cert.W03P755
+public import P11Cert.W03P756
+public import P11Cert.W03P757
+public import P11Cert.W03P758
+public import P11Cert.W03P759
+public import P11Cert.W03P760
+public import P11Cert.W03P761
+public import P11Cert.W03P762
+public import P11Cert.W03P763
+public import P11Cert.W03P764
+public import P11Cert.W03P765
+public import P11Cert.W03P766
+public import P11Cert.W03P767
+public import P11Cert.W03P768
+public import P11Cert.W03P769
+public import P11Cert.W03P770
+public import P11Cert.W03P771
+public import P11Cert.W03P772
+public import P11Cert.W03P773
+public import P11Cert.W03P774
+public import P11Cert.W03P775
+public import P11Cert.W03P776
+public import P11Cert.W03P777
+public import P11Cert.W03P778
+public import P11Cert.W03P779
+public import P11Cert.W03P780
+public import P11Cert.W03P781
+public import P11Cert.W03P782
+public import P11Cert.W03P783
+public import P11Cert.W03P784
+public import P11Cert.W03P785
+public import P11Cert.W03P786
+public import P11Cert.W03P787
+public import P11Cert.W03P788
+public import P11Cert.W03P789
+public import P11Cert.W03P790
+public import P11Cert.W03P791
+public import P11Cert.W03P792
+public import P11Cert.W03P793
+public import P11Cert.W03P794
+public import P11Cert.W03P795
+public import P11Cert.W03P796
+public import P11Cert.W03P797
+public import P11Cert.W03P798
+public import P11Cert.W03P799
+public import P11Cert.W03P800
+public import P11Cert.W03P801
+public import P11Cert.W03P802
+public import P11Cert.W03P803
+public import P11Cert.W03P804
+public import P11Cert.W03P805
+public import P11Cert.W03P806
+public import P11Cert.W03P807
+public import P11Cert.W03P808
+public import P11Cert.W03P809
+public import P11Cert.W03P810
+public import P11Cert.W03P811
+public import P11Cert.W03P812
+public import P11Cert.W03P813
+public import P11Cert.W03P814
+public import P11Cert.W03P815
+public import P11Cert.W03P816
+public import P11Cert.W03P817
+public import P11Cert.W03P818
+public import P11Cert.W03P819
+public import P11Cert.W03U012
+public import P11Cert.W03U013
+public import P11Cert.W03U014
+public import P11Cert.W03T005
+public import P11Cert.W03P820
+public import P11Cert.W03P821
+public import P11Cert.W03P822
+public import P11Cert.W03P823
+public import P11Cert.W03P824
+public import P11Cert.W03P825
+public import P11Cert.W03P826
+public import P11Cert.W03P827
+public import P11Cert.W03P828
+public import P11Cert.W03P829
+public import P11Cert.W03P830
+public import P11Cert.W03P831
+public import P11Cert.W03P832
+public import P11Cert.W03P833
+public import P11Cert.W03P834
+public import P11Cert.W03P835
+public import P11Cert.W03P836
+public import P11Cert.W03P837
+public import P11Cert.W03P838
+public import P11Cert.W03P839
+public import P11Cert.W03P840
+public import P11Cert.W03P841
+public import P11Cert.W03P842
+public import P11Cert.W03P843
+public import P11Cert.W03P844
+public import P11Cert.W03P845
+public import P11Cert.W03P846
+public import P11Cert.W03P847
+public import P11Cert.W03P848
+public import P11Cert.W03P849
+public import P11Cert.W03P850
+public import P11Cert.W03P851
+public import P11Cert.W03P852
+public import P11Cert.W03P853
+public import P11Cert.W03U015
+public import P11Cert.W03U016
+public import P11Cert.W03T006
+public import P11Cert.W03P854
+public import P11Cert.W03P855
+public import P11Cert.W03P856
+public import P11Cert.W03P857
+public import P11Cert.W03P858
+public import P11Cert.W03P859
+public import P11Cert.W03P860
+public import P11Cert.W03P861
+public import P11Cert.W03P862
+public import P11Cert.W03P863
+public import P11Cert.W03P864
+public import P11Cert.W03P865
+public import P11Cert.W03U017
+public import P11Cert.W03T007
+public import P11Cert.W03P866
+public import P11Cert.W03P867
+public import P11Cert.W03P868
+public import P11Cert.W03P869
+public import P11Cert.W03P870
+public import P11Cert.W03P871
+public import P11Cert.W03P872
+public import P11Cert.W03P873
+public import P11Cert.W03P874
+public import P11Cert.W03P875
+public import P11Cert.W03P876
+public import P11Cert.W03P877
+public import P11Cert.W03P878
+public import P11Cert.W03P879
+public import P11Cert.W03P880
+public import P11Cert.W03P881
+public import P11Cert.W03P882
+public import P11Cert.W03P883
+public import P11Cert.W03P884
+public import P11Cert.W03U018
+public import P11Cert.W03T008
+public import P11Cert.W03P885
+public import P11Cert.W03P886
+public import P11Cert.W03P887
+public import P11Cert.W03P888
+public import P11Cert.W03P889
+public import P11Cert.W03P890
+public import P11Cert.W03P891
+public import P11Cert.W03P892
+public import P11Cert.W03P893
+public import P11Cert.W03P894
+public import P11Cert.W03P895
+public import P11Cert.W03P896
+public import P11Cert.W03P897
+public import P11Cert.W03P898
+public import P11Cert.W03P899
+public import P11Cert.W03P900
+public import P11Cert.W03P901
+public import P11Cert.W03P902
+public import P11Cert.W03P903
+public import P11Cert.W03P904
+public import P11Cert.W03P905
+public import P11Cert.W03P906
+public import P11Cert.W03P907
+public import P11Cert.W03U019
+public import P11Cert.W03T009
+public import P11Cert.W03P908
+public import P11Cert.W03P909
+public import P11Cert.W03P910
+public import P11Cert.W03P911
+public import P11Cert.W03P912
+public import P11Cert.W03P913
+public import P11Cert.W03P914
+public import P11Cert.W03P915
+public import P11Cert.W03P916
+public import P11Cert.W03P917
+public import P11Cert.W03P918
+public import P11Cert.W03P919
+public import P11Cert.W03P920
+public import P11Cert.W03P921
+public import P11Cert.W03P922
+public import P11Cert.W03P923
+public import P11Cert.W03P924
+public import P11Cert.W03P925
+public import P11Cert.W03P926
+public import P11Cert.W03P927
+public import P11Cert.W03P928
+public import P11Cert.W03P929
+public import P11Cert.W03P930
+public import P11Cert.W03P931
+public import P11Cert.W03P932
+public import P11Cert.W03P933
+public import P11Cert.W03P934
+public import P11Cert.W03P935
+public import P11Cert.W03T010
+public import P11Cert.W03P936
+public import P11Cert.W03P937
+public import P11Cert.W03P938
+public import P11Cert.W03P939
+public import P11Cert.W03P940
+public import P11Cert.W03P941
+public import P11Cert.W03P942
+public import P11Cert.W03P943
+public import P11Cert.W03P944
+public import P11Cert.W03P945
+public import P11Cert.W03P946
+public import P11Cert.W03T011
+public import P11Cert.W03P947
+public import P11Cert.W03P948
+public import P11Cert.W03P949
+public import P11Cert.W03P950
+public import P11Cert.W03P951
+public import P11Cert.W03P952
+public import P11Cert.W03P953
+public import P11Cert.W03P954
+public import P11Cert.W03P955
+public import P11Cert.W03P956
+public import P11Cert.W03P957
+public import P11Cert.W03P958
+public import P11Cert.W03P959
+public import P11Cert.W03P960
+public import P11Cert.W03P961
+public import P11Cert.W03P962
+public import P11Cert.W03P963
+public import P11Cert.W03T012
+public import P11Cert.W03P964
+public import P11Cert.W03P965
+public import P11Cert.W03P966
+public import P11Cert.W03P967
+public import P11Cert.W03P968
+public import P11Cert.W03P969
+public import P11Cert.W03P970
+public import P11Cert.W03P971
+public import P11Cert.W03P972
+public import P11Cert.W03P973
+public import P11Cert.W03P974
+public import P11Cert.W03P975
+public import P11Cert.W03P976
+public import P11Cert.W03P977
+public import P11Cert.W03P978
+public import P11Cert.W03P979
+public import P11Cert.W03P980
+public import P11Cert.W03P981
+public import P11Cert.W03P982
+public import P11Cert.W03P983
+public import P11Cert.W03P984
+public import P11Cert.W03P985
+public import P11Cert.W03P986
+public import P11Cert.W03U020
+public import P11Cert.W03T013
+public import P11Cert.W04P000
+public import P11Cert.W04P001
+public import P11Cert.W04P002
+public import P11Cert.W04P003
+public import P11Cert.W04P004
+public import P11Cert.W04P005
+public import P11Cert.W04P006
+public import P11Cert.W04P007
+public import P11Cert.W04P008
+public import P11Cert.W04P009
+public import P11Cert.W04P010
+public import P11Cert.W04P011
+public import P11Cert.W04P012
+public import P11Cert.W04P013
+public import P11Cert.W04P014
+public import P11Cert.W04P015
+public import P11Cert.W04P016
+public import P11Cert.W04P017
+public import P11Cert.W04P018
+public import P11Cert.W04P019
+public import P11Cert.W04P020
+public import P11Cert.W04P021
+public import P11Cert.W04P022
+public import P11Cert.W04P023
+public import P11Cert.W04P024
+public import P11Cert.W04P025
+public import P11Cert.W04P026
+public import P11Cert.W04P027
+public import P11Cert.W04P028
+public import P11Cert.W04P029
+public import P11Cert.W04P030
+public import P11Cert.W04P031
+public import P11Cert.W04P032
+public import P11Cert.W04P033
+public import P11Cert.W04P034
+public import P11Cert.W04P035
+public import P11Cert.W04P036
+public import P11Cert.W04P037
+public import P11Cert.W04P038
+public import P11Cert.W04P039
+public import P11Cert.W04P040
+public import P11Cert.W04P041
+public import P11Cert.W04P042
+public import P11Cert.W04P043
+public import P11Cert.W04P044
+public import P11Cert.W04P045
+public import P11Cert.W04P046
+public import P11Cert.W04P047
+public import P11Cert.W04P048
+public import P11Cert.W04P049
+public import P11Cert.W04P050
+public import P11Cert.W04P051
+public import P11Cert.W04P052
+public import P11Cert.W04P053
+public import P11Cert.W04P054
+public import P11Cert.W04P055
+public import P11Cert.W04P056
+public import P11Cert.W04P057
+public import P11Cert.W04P058
+public import P11Cert.W04P059
+public import P11Cert.W04P060
+public import P11Cert.W04P061
+public import P11Cert.W04P062
+public import P11Cert.W04P063
+public import P11Cert.W04P064
+public import P11Cert.W04P065
+public import P11Cert.W04P066
+public import P11Cert.W04P067
+public import P11Cert.W04P068
+public import P11Cert.W04P069
+public import P11Cert.W04P070
+public import P11Cert.W04P071
+public import P11Cert.W04P072
+public import P11Cert.W04P073
+public import P11Cert.W04P074
+public import P11Cert.W04P075
+public import P11Cert.W04T000
+public import P11Cert.W05P000
+public import P11Cert.W05P001
+public import P11Cert.W05P002
+public import P11Cert.W05P003
+public import P11Cert.W05P004
+public import P11Cert.W05P005
+public import P11Cert.W05P006
+public import P11Cert.W05P007
+public import P11Cert.W05P008
+public import P11Cert.W05P009
+public import P11Cert.W05P010
+public import P11Cert.W05P011
+public import P11Cert.W05P012
+public import P11Cert.W05P013
+public import P11Cert.W05T000
+public import P11Cert.W06T000
+public import P11Cert.W06T001
+public import P11Cert.W06T002
+public import P11Cert.W06T003
+public import P11Cert.W06T004
+public import P11Cert.W06P000
+public import P11Cert.W06P001
+public import P11Cert.W06P002
+public import P11Cert.W06P003
+public import P11Cert.W06P004
+public import P11Cert.W06P005
+public import P11Cert.W06P006
+public import P11Cert.W06P007
+public import P11Cert.W06P008
+public import P11Cert.W06P009
+public import P11Cert.W06P010
+public import P11Cert.W06P011
+public import P11Cert.W06P012
+public import P11Cert.W06P013
+public import P11Cert.W06P014
+public import P11Cert.W06P015
+public import P11Cert.W06P016
+public import P11Cert.W06P017
+public import P11Cert.W06P018
+public import P11Cert.W06P019
+public import P11Cert.W06P020
+public import P11Cert.W06P021
+public import P11Cert.W06P022
+public import P11Cert.W06U000
+public import P11Cert.W06T005
+public import P11Cert.W06P023
+public import P11Cert.W06P024
+public import P11Cert.W06P025
+public import P11Cert.W06P026
+public import P11Cert.W06P027
+public import P11Cert.W06P028
+public import P11Cert.W06P029
+public import P11Cert.W06P030
+public import P11Cert.W06P031
+public import P11Cert.W06P032
+public import P11Cert.W06T006
+public import P11Cert.W06P033
+public import P11Cert.W06P034
+public import P11Cert.W06P035
+public import P11Cert.W06P036
+public import P11Cert.W06P037
+public import P11Cert.W06P038
+public import P11Cert.W06P039
+public import P11Cert.W06P040
+public import P11Cert.W06P041
+public import P11Cert.W06T007
+public import P11Cert.W06P042
+public import P11Cert.W06P043
+public import P11Cert.W06P044
+public import P11Cert.W06P045
+public import P11Cert.W06P046
+public import P11Cert.W06T008
+public import P11Cert.Swap
+
+/-! # P11Cert.Final
+
+Goodness of the skeleton units and the main theorem.
+Generated by `discovery/s13_gen.py` (step S0013, 2026-12-15).
+No `sorry`, no `admit`, no `axiom`, no `native_decide`. -/
+
+set_option linter.mathlibStandardSet false
+
+@[expose] public section
+
+namespace P11
+
+theorem sks1_rg0_good : ∀ R ∈ sks1_rg0, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t6_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t7_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t8_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t9_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t10_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t11_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t12_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t13_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t14_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t15_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t16_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t17_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t18_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t19_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t20_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t21_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t22_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t23_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t24_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t25_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t26_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t27_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t28_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t29_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t30_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t31_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t32_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t33_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t34_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t35_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t36_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t37_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t38_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t39_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t40_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t41_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t42_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t43_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t44_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t45_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm37_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t46_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t47_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t48_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t49_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t50_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t51_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t52_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t53_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t54_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t55_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t56_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t57_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t58_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t59_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t60_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t61_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm38_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm39_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t62_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t63_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t64_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t65_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t66_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks1_rg1_good : ∀ R ∈ sks1_rg1, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t67_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t68_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t69_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t70_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t71_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t72_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t73_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t74_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t75_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t76_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t77_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm40_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t78_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t79_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t80_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t81_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t82_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t83_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t84_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t85_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks1_regs_good : ∀ R ∈ sks1_regs, FGoodN NGoal2 R :=
+  List.forall_mem_append.2 ⟨sks1_rg0_good, sks1_rg1_good⟩
+
+theorem sks1_good : FGoodN NGoal2 sks1_root :=
+  runN_root NGoal2 NBimgN nbimgN_goal2 sks1_regs sks1_regs_good sks1_ins sks1_root sks1_ok
+
+theorem sks2_rg0_good : ∀ R ∈ sks2_rg0, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t102_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t103_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t104_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t105_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t106_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t107_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t108_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t109_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t110_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t111_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t112_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t113_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t114_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t115_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm41_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t116_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t117_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm42_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t118_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t119_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t120_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t121_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t122_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t123_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t124_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t125_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t126_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t127_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm43_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm44_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t128_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t129_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t130_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t131_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t132_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t133_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t134_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t135_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t136_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t137_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t138_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t139_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t140_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t141_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t142_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t143_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t144_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t145_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t146_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t147_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t148_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t149_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t150_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t151_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t152_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t153_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t154_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t155_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t156_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t157_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t158_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t159_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t160_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t161_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks2_rg1_good : ∀ R ∈ sks2_rg1, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t162_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t163_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm45_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm46_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t164_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t165_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t166_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t167_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t168_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t169_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t170_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t171_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t172_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t173_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t174_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t175_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t176_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t177_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t178_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t179_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t180_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t181_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t182_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t183_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t184_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t185_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t186_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t187_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t188_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t189_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks2_regs_good : ∀ R ∈ sks2_regs, FGoodN NGoal2 R :=
+  List.forall_mem_append.2 ⟨sks2_rg0_good, sks2_rg1_good⟩
+
+theorem sks2_good : FGoodN NGoal2 sks2_root :=
+  runN_root NGoal2 NBimgN nbimgN_goal2 sks2_regs sks2_regs_good sks2_ins sks2_root sks2_ok
+
+theorem sks3_rg0_good : ∀ R ∈ sks3_rg0, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t190_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t191_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t192_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t193_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t194_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t195_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t196_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t197_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t198_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t199_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t200_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t201_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t202_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t203_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t204_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t205_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t206_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t207_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t208_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t209_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t210_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t211_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t212_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t213_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t214_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t215_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t216_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t217_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t218_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t219_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t220_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t221_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t222_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t223_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t224_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t225_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t226_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t227_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t228_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t229_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t230_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t231_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t232_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t233_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t234_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t235_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t236_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t237_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t238_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t239_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t240_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t241_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t242_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t243_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t244_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t245_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t246_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t247_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t248_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t249_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t250_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t251_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t252_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t253_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks3_rg1_good : ∀ R ∈ sks3_rg1, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t254_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t255_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t256_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t257_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t258_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t259_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t260_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t261_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t262_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t263_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t264_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t265_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t266_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t267_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t268_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t269_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t270_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t271_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t272_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t273_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm47_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm48_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm49_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t274_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t275_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t276_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t277_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t278_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t279_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t280_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t281_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t282_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t283_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t284_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t285_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t286_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t287_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t288_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t289_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t290_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t291_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t292_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t293_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t294_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t295_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t296_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t297_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t298_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t299_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t300_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t301_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t302_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t303_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t304_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t305_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t306_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t307_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t308_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t309_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t310_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t311_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t312_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t313_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t314_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks3_rg2_good : ∀ R ∈ sks3_rg2, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t315_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t316_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t317_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t318_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t319_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t320_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t321_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t322_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t323_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t324_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t325_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t326_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t327_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t328_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t329_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t330_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t331_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t332_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t333_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t334_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t335_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t336_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t337_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t338_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t339_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t340_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t341_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t342_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t343_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t344_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t345_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t346_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t347_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t348_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t349_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t350_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t351_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t352_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t353_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t354_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t355_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t356_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t357_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t358_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t359_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t360_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t361_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t362_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t363_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t364_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t365_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks3_regs_good : ∀ R ∈ sks3_regs, FGoodN NGoal2 R :=
+  List.forall_mem_append.2 ⟨sks3_rg0_good, List.forall_mem_append.2 ⟨sks3_rg1_good, sks3_rg2_good⟩⟩
+
+theorem sks3_good : FGoodN NGoal2 sks3_root :=
+  runN_root NGoal2 NBimgN nbimgN_goal2 sks3_regs sks3_regs_good sks3_ins sks3_root sks3_ok
+
+theorem sks4_regs_good : ∀ R ∈ sks4_regs, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t414_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t415_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t416_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t417_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t418_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t419_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t420_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t421_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t422_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t423_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t424_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t425_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t426_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t427_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t428_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t429_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t430_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t431_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t432_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t433_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t434_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t435_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm102_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t436_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t437_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t438_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t439_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t440_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t441_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t442_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t443_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t444_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t445_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t446_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t447_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t448_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t449_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm103_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm104_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm105_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm106_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t450_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t451_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm107_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm108_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm109_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm110_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t452_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t453_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks4_good : FGoodN NGoal2 sks4_root :=
+  runN_root NGoal2 NBimgN nbimgN_goal2 sks4_regs sks4_regs_good sks4_ins sks4_root sks4_ok
+
+theorem sks5_regs_good : ∀ R ∈ sks5_regs, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t454_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t455_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t456_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t457_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t458_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t459_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t460_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t461_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t462_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t463_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t464_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t465_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t466_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t467_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks5_good : FGoodN NGoal2 sks5_root :=
+  runN_root NGoal2 NBimgN nbimgN_goal2 sks5_regs sks5_regs_good sks5_ins sks5_root sks5_ok
+
+theorem sks6_regs_good : ∀ R ∈ sks6_regs, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t468_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t469_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t470_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t471_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t472_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t473_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t474_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t475_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t476_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t477_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t478_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t479_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t480_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t481_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t482_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t483_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t484_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t485_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t486_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t487_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t488_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t489_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks6_good : FGoodN NGoal2 sks6_root :=
+  runN_root NGoal2 NBimgN nbimgN_goal2 sks6_regs sks6_regs_good sks6_ins sks6_root sks6_ok
+
+theorem sks7_regs_good : ∀ R ∈ sks7_regs, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t490_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t491_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t492_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t493_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t494_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t495_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t496_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t497_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm111_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm112_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm113_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t498_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t499_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm114_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm115_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm116_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm117_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm118_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t500_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t501_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t502_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t503_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t504_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t505_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t506_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t507_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t508_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t509_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t510_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t511_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t512_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t513_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t514_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t515_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t516_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t517_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t518_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t519_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t520_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t521_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t522_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t523_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t524_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t525_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t526_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t527_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks7_good : FGoodN NGoal2 sks7_root :=
+  runN_root NGoal2 NBimgN nbimgN_goal2 sks7_regs sks7_regs_good sks7_ins sks7_root sks7_ok
+
+theorem sks8_rg0_good : ∀ R ∈ sks8_rg0, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t528_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t529_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t530_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t531_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t532_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t533_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t534_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t535_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t536_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t537_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t538_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t539_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t540_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t541_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t542_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t543_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t544_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t545_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t546_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t547_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t548_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t549_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t550_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t551_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t552_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t553_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t554_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t555_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t556_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t557_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t558_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t559_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t560_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t561_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t562_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t563_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t564_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t565_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t566_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t567_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t568_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t569_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t570_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t571_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t572_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t573_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t574_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t575_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t576_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t577_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t578_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t579_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t580_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t581_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t582_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t583_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t584_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t585_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t586_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t587_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t588_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t589_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t590_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t591_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks8_rg1_good : ∀ R ∈ sks8_rg1, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t592_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t593_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t594_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t595_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t596_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t597_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t598_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t599_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t600_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t601_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t602_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t603_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t604_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t605_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t606_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t607_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t608_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t609_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t610_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t611_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t612_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t613_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm119_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm120_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm121_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t614_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t615_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t616_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t617_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t618_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t619_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t620_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t621_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t622_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t623_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t624_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t625_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t626_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t627_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t628_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t629_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t630_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t631_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t632_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t633_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t634_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t635_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t636_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t637_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t638_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t639_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t640_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t641_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t642_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t643_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t644_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t645_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t646_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t647_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t648_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t649_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t650_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t651_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t652_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks8_rg2_good : ∀ R ∈ sks8_rg2, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t653_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t654_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t655_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t656_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t657_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t658_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t659_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t660_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t661_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t662_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t663_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t664_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t665_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t666_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t667_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t668_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t669_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t670_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t671_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t672_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t673_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t674_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t675_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t676_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t677_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t678_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t679_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t680_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t681_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t682_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t683_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t684_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t685_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t686_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t687_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t688_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t689_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t690_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t691_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t692_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t693_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t694_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t695_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t696_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t697_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t698_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t699_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t700_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t701_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t702_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t703_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t704_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t705_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks8_regs_good : ∀ R ∈ sks8_regs, FGoodN NGoal2 R :=
+  List.forall_mem_append.2 ⟨sks8_rg0_good, List.forall_mem_append.2 ⟨sks8_rg1_good, sks8_rg2_good⟩⟩
+
+theorem sks8_good : FGoodN NGoal2 sks8_root :=
+  runN_root NGoal2 NBimgN nbimgN_goal2 sks8_regs sks8_regs_good sks8_ins sks8_root sks8_ok
+
+theorem sks9_rg0_good : ∀ R ∈ sks9_rg0, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up skm122_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm123_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm124_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm125_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm126_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm127_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm128_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm129_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm130_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm131_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm132_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm133_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t706_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t707_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm134_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t708_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t709_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t710_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t711_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t712_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t713_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t714_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t715_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t716_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t717_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm135_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm136_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm137_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t718_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t719_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t720_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t721_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm138_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm139_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm140_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm141_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm142_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm143_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm144_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm145_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm146_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm147_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t722_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t723_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm148_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t724_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t725_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm149_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm150_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm151_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t726_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t727_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm152_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm153_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm154_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm155_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t728_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t729_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm156_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm157_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm158_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm159_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t730_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t731_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks9_rg1_good : ∀ R ∈ sks9_rg1, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t732_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t733_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t734_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t735_good,
+    List.forall_mem_nil _⟩⟩⟩⟩
+
+theorem sks9_regs_good : ∀ R ∈ sks9_regs, FGoodN NGoal2 R :=
+  List.forall_mem_append.2 ⟨sks9_rg0_good, sks9_rg1_good⟩
+
+theorem sks9_good : FGoodN NGoal2 sks9_root :=
+  runN_root NGoal2 NBimgN nbimgN_goal2 sks9_regs sks9_regs_good sks9_ins sks9_root sks9_ok
+
+theorem sks10_rg0_good : ∀ R ∈ sks10_rg0, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up skm160_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t736_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t737_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm161_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t738_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t739_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t740_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t741_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t742_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t743_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm162_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t744_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t745_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm163_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm164_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t746_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t747_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm165_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm166_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm167_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm168_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t748_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t749_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t750_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t751_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm169_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t752_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t753_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t754_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t755_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t756_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t757_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm170_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t758_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t759_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t760_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t761_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t762_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t763_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t764_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t765_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t766_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t767_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm171_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t768_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t769_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t770_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t771_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t772_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t773_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t774_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t775_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t776_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t777_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t778_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t779_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t780_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t781_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t782_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t783_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm172_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t784_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t785_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t786_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks10_rg1_good : ∀ R ∈ sks10_rg1, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t787_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t788_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t789_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t790_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t791_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm173_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t792_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t793_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t794_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t795_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t796_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t797_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t798_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t799_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t800_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t801_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t802_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t803_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t804_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t805_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t806_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t807_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t808_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t809_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t810_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t811_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t812_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t813_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm174_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t814_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t815_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t816_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t817_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t818_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t819_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t820_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t821_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t822_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t823_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t824_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t825_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm175_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t826_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t827_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t828_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t829_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t830_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t831_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t832_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t833_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t834_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t835_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t836_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t837_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t838_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t839_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm176_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t840_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t841_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t842_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t843_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t844_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t845_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm177_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks10_rg2_good : ∀ R ∈ sks10_rg2, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t846_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t847_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t848_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t849_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t850_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t851_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t852_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t853_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t854_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t855_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm178_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t856_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t857_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm179_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t858_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t859_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm180_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t860_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t861_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t862_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t863_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t864_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t865_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t866_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t867_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t868_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t869_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t870_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t871_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t872_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t873_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t874_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t875_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm181_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm182_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t876_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t877_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t878_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t879_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t880_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t881_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm183_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t882_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t883_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t884_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t885_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t886_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t887_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm184_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t888_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t889_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t890_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t891_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm185_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm186_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t892_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t893_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t894_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t895_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t896_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t897_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t898_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t899_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t900_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks10_rg3_good : ∀ R ∈ sks10_rg3, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t901_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t902_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t903_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t904_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t905_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t906_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t907_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t908_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t909_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm187_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t910_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t911_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t912_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t913_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t914_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t915_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t916_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t917_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t918_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t919_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks10_regs_good : ∀ R ∈ sks10_regs, FGoodN NGoal2 R :=
+  List.forall_mem_append.2 ⟨sks10_rg0_good, List.forall_mem_append.2 ⟨sks10_rg1_good, List.forall_mem_append.2 ⟨sks10_rg2_good, sks10_rg3_good⟩⟩⟩
+
+theorem sks10_good : FGoodN NGoal2 sks10_root :=
+  runN_root NGoal2 NBimgN nbimgN_goal2 sks10_regs sks10_regs_good sks10_ins sks10_root sks10_ok
+
+theorem sks11_rg0_good : ∀ R ∈ sks11_rg0, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up skm188_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t920_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t921_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t922_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t923_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t924_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t925_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t926_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t927_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t928_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t929_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t930_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t931_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm189_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t932_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t933_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t934_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t935_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t936_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t937_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t938_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t939_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t940_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t941_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t942_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t943_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t944_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t945_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t946_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t947_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t948_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t949_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm190_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t950_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t951_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t952_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t953_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t954_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t955_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t956_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t957_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t958_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t959_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t960_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t961_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t962_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t963_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t964_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t965_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm191_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t966_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t967_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t968_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t969_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm192_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t970_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t971_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t972_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t973_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t974_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t975_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t976_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t977_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t978_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks11_rg1_good : ∀ R ∈ sks11_rg1, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t979_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm193_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t980_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t981_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t982_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t983_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t984_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t985_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t986_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t987_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t988_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t989_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t990_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t991_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t992_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t993_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t994_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t995_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t996_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t997_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm194_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t998_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t999_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1000_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1001_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1002_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1003_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1004_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1005_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1006_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1007_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm195_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm196_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1008_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1009_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1010_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1011_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1012_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1013_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1014_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1015_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1016_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1017_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1018_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1019_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm197_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1020_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1021_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1022_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1023_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1024_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1025_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm198_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1026_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1027_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1028_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1029_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1030_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1031_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1032_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1033_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1034_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1035_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1036_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks11_rg2_good : ∀ R ∈ sks11_rg2, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t1037_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1038_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1039_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1040_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1041_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1042_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1043_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1044_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1045_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1046_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1047_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1048_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1049_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1050_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1051_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1052_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1053_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1054_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1055_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1056_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1057_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1058_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1059_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1060_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1061_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1062_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1063_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1064_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1065_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1066_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1067_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1068_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1069_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1070_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1071_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1072_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1073_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1074_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1075_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1076_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1077_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm199_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1078_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1079_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm200_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1080_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1081_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1082_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1083_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1084_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1085_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm201_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1086_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1087_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1088_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1089_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1090_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1091_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1092_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1093_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1094_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1095_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1096_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1097_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks11_rg3_good : ∀ R ∈ sks11_rg3, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t1098_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1099_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1100_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1101_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1102_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1103_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1104_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1105_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1106_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1107_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm202_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1108_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1109_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1110_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1111_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1112_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1113_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1114_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1115_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1116_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1117_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1118_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1119_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1120_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1121_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1122_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1123_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1124_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1125_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1126_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1127_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1128_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1129_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1130_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1131_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1132_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1133_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1134_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1135_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1136_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1137_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1138_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1139_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm203_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1140_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1141_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1142_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1143_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1144_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1145_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm204_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1146_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1147_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1148_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1149_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1150_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1151_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1152_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1153_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1154_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1155_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1156_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1157_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1158_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks11_rg4_good : ∀ R ∈ sks11_rg4, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t1159_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1160_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1161_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1162_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1163_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1164_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1165_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1166_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1167_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1168_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1169_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1170_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1171_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1172_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1173_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1174_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1175_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1176_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1177_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1178_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1179_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm205_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1180_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1181_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1182_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1183_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1184_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1185_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1186_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1187_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1188_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1189_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1190_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1191_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1192_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1193_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1194_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1195_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1196_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1197_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm206_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1198_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1199_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1200_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1201_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1202_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1203_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1204_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1205_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1206_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1207_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1208_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1209_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1210_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1211_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1212_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1213_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1214_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1215_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1216_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1217_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1218_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1219_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1220_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks11_rg5_good : ∀ R ∈ sks11_rg5, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t1221_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1222_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1223_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1224_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1225_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1226_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1227_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1228_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1229_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1230_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1231_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1232_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1233_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1234_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1235_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks11_regs_good : ∀ R ∈ sks11_regs, FGoodN NGoal2 R :=
+  List.forall_mem_append.2 ⟨sks11_rg0_good, List.forall_mem_append.2 ⟨sks11_rg1_good, List.forall_mem_append.2 ⟨sks11_rg2_good, List.forall_mem_append.2 ⟨sks11_rg3_good, List.forall_mem_append.2 ⟨sks11_rg4_good, sks11_rg5_good⟩⟩⟩⟩⟩
+
+theorem sks11_good : FGoodN NGoal2 sks11_root :=
+  runN_root NGoal2 NBimgN nbimgN_goal2 sks11_regs sks11_regs_good sks11_ins sks11_root sks11_ok
+
+theorem sks12_rg0_good : ∀ R ∈ sks12_rg0, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t1236_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1237_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1238_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1239_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1240_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1241_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1242_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1243_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1244_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1245_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1246_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1247_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1248_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1249_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1250_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1251_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1252_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1253_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1254_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1255_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm207_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1256_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1257_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm208_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1258_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1259_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm209_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm210_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1260_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1261_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1262_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1263_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1264_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1265_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1266_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1267_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1268_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1269_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1270_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1271_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1272_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1273_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1274_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1275_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1276_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1277_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1278_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1279_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm211_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1280_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1281_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm212_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm213_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1282_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1283_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1284_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1285_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1286_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1287_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1288_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1289_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1290_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1291_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1292_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks12_rg1_good : ∀ R ∈ sks12_rg1, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t1293_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1294_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1295_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1296_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1297_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1298_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1299_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1300_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1301_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1302_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1303_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1304_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1305_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1306_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1307_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1308_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1309_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1310_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1311_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1312_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1313_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1314_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1315_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1316_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1317_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1318_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1319_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1320_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1321_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1322_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1323_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1324_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1325_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1326_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1327_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1328_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1329_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1330_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1331_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1332_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1333_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1334_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1335_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1336_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1337_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1338_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1339_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1340_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1341_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1342_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1343_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1344_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1345_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks12_regs_good : ∀ R ∈ sks12_regs, FGoodN NGoal2 R :=
+  List.forall_mem_append.2 ⟨sks12_rg0_good, sks12_rg1_good⟩
+
+theorem sks12_good : FGoodN NGoal2 sks12_root :=
+  runN_root NGoal2 NBimgN nbimgN_goal2 sks12_regs sks12_regs_good sks12_ins sks12_root sks12_ok
+
+theorem sks13_rg0_good : ∀ R ∈ sks13_rg0, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t1346_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1347_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm214_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1348_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1349_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1350_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1351_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm215_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1352_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1353_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1354_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1355_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm216_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm217_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1356_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1357_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1358_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1359_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1360_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1361_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm218_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1362_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1363_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1364_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1365_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm219_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1366_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1367_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1368_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1369_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1370_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1371_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1372_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1373_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm220_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm221_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1374_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1375_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1376_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1377_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1378_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1379_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1380_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1381_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1382_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1383_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm222_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1384_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1385_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1386_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1387_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1388_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1389_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm223_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm224_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1390_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1391_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm225_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1392_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1393_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1394_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1395_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1396_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1397_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks13_rg1_good : ∀ R ∈ sks13_rg1, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t1398_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1399_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1400_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1401_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm226_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1402_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1403_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm227_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1404_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1405_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1406_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1407_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1408_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1409_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1410_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1411_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm228_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1412_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1413_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1414_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1415_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1416_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1417_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1418_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1419_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1420_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1421_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1422_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1423_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1424_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1425_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1426_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1427_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1428_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1429_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1430_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1431_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1432_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1433_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1434_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1435_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1436_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1437_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1438_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1439_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1440_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1441_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1442_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1443_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1444_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1445_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1446_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1447_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1448_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1449_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1450_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1451_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1452_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1453_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1454_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1455_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1456_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1457_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1458_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks13_rg2_good : ∀ R ∈ sks13_rg2, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t1459_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1460_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1461_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1462_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1463_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1464_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1465_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1466_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1467_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1468_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1469_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1470_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1471_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1472_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1473_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1474_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1475_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1476_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1477_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1478_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1479_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1480_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1481_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1482_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1483_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1484_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1485_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1486_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1487_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1488_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1489_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm229_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1490_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1491_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1492_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1493_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1494_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1495_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1496_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1497_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1498_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1499_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1500_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1501_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1502_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1503_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1504_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1505_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1506_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1507_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1508_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1509_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1510_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1511_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1512_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1513_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1514_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1515_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1516_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1517_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1518_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1519_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1520_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1521_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks13_rg3_good : ∀ R ∈ sks13_rg3, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t1522_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1523_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1524_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1525_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1526_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1527_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1528_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1529_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1530_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1531_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1532_good,
+    List.forall_mem_cons.2 ⟨t1533_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1534_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1535_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1536_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1537_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1538_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1539_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1540_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1541_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1542_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1543_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1544_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1545_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1546_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1547_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1548_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1549_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1550_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1551_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1552_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1553_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1554_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1555_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1556_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1557_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1558_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1559_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1560_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1561_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm230_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1562_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1563_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1564_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1565_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1566_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1567_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1568_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1569_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1570_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1571_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1572_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1573_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1574_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1575_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1576_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1577_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1578_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1579_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1580_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1581_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1582_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1583_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1584_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks13_rg4_good : ∀ R ∈ sks13_rg4, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t1585_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1586_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1587_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1588_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1589_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1590_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1591_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1592_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1593_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1594_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1595_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1596_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1597_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1598_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1599_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1600_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1601_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1602_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1603_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1604_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1605_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1606_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1607_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1608_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1609_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1610_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1611_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1612_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1613_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1614_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1615_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1616_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1617_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1618_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1619_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1620_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1621_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1622_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1623_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1624_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1625_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks13_regs_good : ∀ R ∈ sks13_regs, FGoodN NGoal2 R :=
+  List.forall_mem_append.2 ⟨sks13_rg0_good, List.forall_mem_append.2 ⟨sks13_rg1_good, List.forall_mem_append.2 ⟨sks13_rg2_good, List.forall_mem_append.2 ⟨sks13_rg3_good, sks13_rg4_good⟩⟩⟩⟩
+
+theorem sks13_good : FGoodN NGoal2 sks13_root :=
+  runN_root NGoal2 NBimgN nbimgN_goal2 sks13_regs sks13_regs_good sks13_ins sks13_root sks13_ok
+
+theorem sks14_rg0_good : ∀ R ∈ sks14_rg0, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t1626_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1627_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1628_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1629_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1630_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1631_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1632_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1633_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1634_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1635_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1636_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1637_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1638_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1639_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1640_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1641_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1642_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1643_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1644_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1645_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm231_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1646_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1647_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm232_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1648_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1649_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm233_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm234_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1650_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1651_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1652_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1653_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1654_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1655_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1656_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1657_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1658_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1659_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1660_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1661_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1662_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1663_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1664_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1665_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1666_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1667_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1668_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1669_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm235_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1670_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1671_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm236_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm237_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1672_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1673_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1674_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1675_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1676_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1677_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1678_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1679_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1680_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1681_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1682_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks14_rg1_good : ∀ R ∈ sks14_rg1, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t1683_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1684_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1685_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1686_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1687_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1688_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1689_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1690_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1691_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1692_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1693_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1694_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1695_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1696_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1697_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1698_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1699_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1700_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1701_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1702_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1703_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1704_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1705_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1706_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1707_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1708_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1709_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1710_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1711_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1712_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1713_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm238_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1714_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1715_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1716_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1717_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1718_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1719_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1720_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1721_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1722_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1723_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1724_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1725_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1726_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1727_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1728_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1729_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1730_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1731_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1732_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1733_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1734_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1735_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1736_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1737_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1738_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1739_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1740_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1741_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm239_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1742_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1743_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1744_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks14_rg2_good : ∀ R ∈ sks14_rg2, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t1745_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1746_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1747_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1748_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1749_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1750_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1751_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1752_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1753_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1754_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1755_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1756_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1757_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1758_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1759_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1760_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1761_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1762_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1763_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1764_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1765_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1766_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1767_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1768_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1769_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1770_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1771_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1772_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1773_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1774_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1775_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1776_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1777_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1778_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1779_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1780_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1781_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1782_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1783_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1784_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1785_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1786_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1787_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1788_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1789_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1790_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1791_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1792_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1793_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1794_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1795_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1796_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1797_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1798_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1799_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1800_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1801_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1802_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1803_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1804_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1805_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1806_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1807_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1808_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks14_rg3_good : ∀ R ∈ sks14_rg3, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t1809_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1810_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1811_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1812_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1813_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1814_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1815_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1816_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1817_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1818_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1819_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1820_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1821_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1822_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1823_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1824_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1825_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1826_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1827_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1828_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1829_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1830_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1831_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1832_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1833_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1834_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1835_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1836_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1837_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1838_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1839_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1840_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1841_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1842_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1843_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks14_regs_good : ∀ R ∈ sks14_regs, FGoodN NGoal2 R :=
+  List.forall_mem_append.2 ⟨sks14_rg0_good, List.forall_mem_append.2 ⟨sks14_rg1_good, List.forall_mem_append.2 ⟨sks14_rg2_good, sks14_rg3_good⟩⟩⟩
+
+theorem sks14_good : FGoodN NGoal2 sks14_root :=
+  runN_root NGoal2 NBimgN nbimgN_goal2 sks14_regs sks14_regs_good sks14_ins sks14_root sks14_ok
+
+theorem sks15_rg0_good : ∀ R ∈ sks15_rg0, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t1844_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1845_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1846_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1847_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1848_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1849_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1850_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1851_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1852_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1853_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1854_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1855_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm240_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm241_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1856_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1857_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1858_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1859_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1860_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1861_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1862_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1863_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1864_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1865_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1866_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1867_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1868_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1869_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1870_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1871_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1872_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1873_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1874_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1875_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1876_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1877_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1878_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1879_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1880_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1881_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1882_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1883_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1884_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1885_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1886_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1887_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1888_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1889_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1890_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1891_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1892_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1893_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1894_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1895_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1896_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1897_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1898_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1899_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1900_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1901_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1902_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1903_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1904_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1905_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks15_rg1_good : ∀ R ∈ sks15_rg1, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t1906_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1907_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1908_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1909_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1910_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1911_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1912_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1913_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1914_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1915_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm242_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1916_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1917_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1918_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1919_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1920_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1921_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1922_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1923_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1924_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1925_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1926_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1927_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1928_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1929_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1930_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1931_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1932_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1933_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1934_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1935_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1936_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1937_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1938_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1939_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1940_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1941_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1942_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1943_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1944_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1945_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1946_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1947_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1948_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1949_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1950_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1951_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1952_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1953_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1954_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1955_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1956_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1957_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1958_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1959_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1960_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1961_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1962_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1963_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1964_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1965_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1966_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1967_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1968_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks15_rg2_good : ∀ R ∈ sks15_rg2, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t1969_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1970_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1971_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1972_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1973_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1974_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1975_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1976_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1977_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1978_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1979_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1980_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1981_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1982_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1983_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm243_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1984_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1985_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1986_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1987_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1988_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1989_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1990_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1991_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1992_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1993_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1994_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1995_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1996_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1997_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1998_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1999_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2000_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2001_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2002_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2003_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2004_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2005_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2006_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2007_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2008_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2009_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2010_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2011_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2012_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2013_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2014_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2015_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2016_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2017_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2018_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2019_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2020_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2021_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2022_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2023_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2024_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2025_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2026_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2027_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2028_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2029_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2030_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2031_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks15_rg3_good : ∀ R ∈ sks15_rg3, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t2032_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2033_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2034_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2035_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2036_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2037_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2038_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2039_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2040_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2041_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2042_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2043_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2044_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2045_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks15_regs_good : ∀ R ∈ sks15_regs, FGoodN NGoal2 R :=
+  List.forall_mem_append.2 ⟨sks15_rg0_good, List.forall_mem_append.2 ⟨sks15_rg1_good, List.forall_mem_append.2 ⟨sks15_rg2_good, sks15_rg3_good⟩⟩⟩
+
+theorem sks15_good : FGoodN NGoal2 sks15_root :=
+  runN_root NGoal2 NBimgN nbimgN_goal2 sks15_regs sks15_regs_good sks15_ins sks15_root sks15_ok
+
+theorem sks16_rg0_good : ∀ R ∈ sks16_rg0, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up skm244_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2046_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2047_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm245_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm246_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm247_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2048_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2049_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm248_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm249_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2050_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2051_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm250_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm251_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm252_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2052_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2053_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm253_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2054_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2055_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2056_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2057_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm254_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm255_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2058_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2059_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2060_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2061_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm256_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2062_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2063_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm257_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2064_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2065_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2066_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2067_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm258_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2068_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2069_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2070_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2071_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm259_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm260_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm261_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm262_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm263_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm264_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2072_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2073_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2074_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2075_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm265_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2076_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2077_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2078_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2079_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2080_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2081_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2082_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2083_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm266_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2084_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2085_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2086_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks16_rg1_good : ∀ R ∈ sks16_rg1, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up t2087_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2088_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2089_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2090_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2091_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2092_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2093_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2094_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2095_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm267_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm268_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm269_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm270_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm271_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm272_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm273_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm274_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2096_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2097_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm275_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2098_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2099_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm276_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2100_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2101_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2102_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2103_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2104_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2105_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm277_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm278_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm279_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2106_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2107_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm280_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2108_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2109_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2110_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2111_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sks16_regs_good : ∀ R ∈ sks16_regs, FGoodN NGoal2 R :=
+  List.forall_mem_append.2 ⟨sks16_rg0_good, sks16_rg1_good⟩
+
+theorem sks16_good : FGoodN NGoal2 sks16_root :=
+  runN_root NGoal2 NBimgN nbimgN_goal2 sks16_regs sks16_regs_good sks16_ins sks16_root sks16_ok
+
+theorem sk_rg0_good : ∀ R ∈ sk_rg0, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up skm0_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm1_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm2_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm3_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm4_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm5_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm6_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm7_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm8_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm9_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm10_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm11_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm12_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm13_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm14_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm15_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm16_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm17_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm18_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm19_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm20_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm21_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm22_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm23_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm24_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm25_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm26_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm27_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm28_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm29_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm30_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm31_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm32_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm33_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t0_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t1_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm34_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t2_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t3_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm35_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm36_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t4_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t5_good,
+    List.forall_mem_cons.2 ⟨sks1_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t86_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t87_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t88_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t89_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t90_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t91_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t92_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t93_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t94_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t95_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t96_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t97_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t98_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t99_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t100_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t101_good,
+    List.forall_mem_cons.2 ⟨sks2_good,
+    List.forall_mem_cons.2 ⟨sks3_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm50_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm51_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sk_rg1_good : ∀ R ∈ sk_rg1, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up skm52_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm53_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm54_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm55_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm56_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm57_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm58_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm59_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm60_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm61_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm62_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm63_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm64_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm65_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t366_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t367_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t368_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t369_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm66_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm67_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t370_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t371_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm68_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm69_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t372_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t373_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm70_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm71_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm72_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t374_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t375_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm73_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t376_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t377_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t378_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t379_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t380_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t381_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t382_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t383_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t384_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t385_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm74_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm75_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm76_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t386_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t387_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm77_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm78_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t388_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t389_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm79_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm80_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm81_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t390_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t391_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm82_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm83_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm84_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm85_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t392_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t393_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm86_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm87_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sk_rg2_good : ∀ R ∈ sk_rg2, FGoodN NGoal2 R :=
+  List.forall_mem_cons.2 ⟨fgoodN_up skm88_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm89_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t394_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t395_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm90_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm91_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm92_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm93_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm94_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm95_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t396_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t397_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm96_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t398_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t399_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t400_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t401_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t402_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t403_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm97_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm98_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t404_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t405_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm99_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t406_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t407_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm100_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up skm101_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t408_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t409_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t410_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t411_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t412_good,
+    List.forall_mem_cons.2 ⟨fgoodN_up t413_good,
+    List.forall_mem_cons.2 ⟨sks4_good,
+    List.forall_mem_cons.2 ⟨sks5_good,
+    List.forall_mem_cons.2 ⟨sks6_good,
+    List.forall_mem_cons.2 ⟨sks7_good,
+    List.forall_mem_cons.2 ⟨sks8_good,
+    List.forall_mem_cons.2 ⟨sks9_good,
+    List.forall_mem_cons.2 ⟨sks10_good,
+    List.forall_mem_cons.2 ⟨sks11_good,
+    List.forall_mem_cons.2 ⟨sks12_good,
+    List.forall_mem_cons.2 ⟨sks13_good,
+    List.forall_mem_cons.2 ⟨sks14_good,
+    List.forall_mem_cons.2 ⟨sks15_good,
+    List.forall_mem_cons.2 ⟨sks16_good,
+    List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+theorem sk_regs_good : ∀ R ∈ sk_regs, FGoodN NGoal2 R :=
+  List.forall_mem_append.2 ⟨sk_rg0_good, List.forall_mem_append.2 ⟨sk_rg1_good, sk_rg2_good⟩⟩
+
+theorem sk_good : FGoodN NGoal2 sk_root :=
+  runN_root NGoal2 NBimgN nbimgN_goal2 sk_regs sk_regs_good sk_ins sk_root sk_ok
+
+/-- **Main theorem (p = 11).**  `rho 11 Q = R11`, `R11` is the least radius of an eleven-disk covering
+of `Q` (centers unrestricted), finite non-attainment (N2), and the wide far-field statement
+`FarFieldW`.  From the far-field tree for the goal `NGoal2` (`P11Cert.Swap`). -/
+theorem p11_main : (rho 11 Q = R11 ∧ IsLeast {r : ℝ | ∃ F : Fin 11 → Pt, Cover Q F r} R11 ∧
+    ∀ V : Finset Pt, (∀ v ∈ V, v ∈ Q) → rho 11 (V : Set Pt) < rho 11 Q) ∧ FarFieldW :=
+  main_of_goodN2 sk_root sk_root_ok sk_good
+
+/-- **(L)**, unconditional: eleven closed disks of radius `r` (centers unrestricted) cover
+`Q` only if `R11 ≤ r`. -/
+theorem lowerBound : LowerBound := L_of_FFW p11_main.2
+
+/-- **(FFO)**: every labeled covering at `r < R11` with normalized, ordered free centers lies, reflected, in the
+wide near-field box (there is none, by (L)). -/
+theorem farFieldO : FarFieldO := FFO_of_L lowerBound
+
+/-- **The frozen p = 11 claim register** (REPORT §1): (C0) the root system has a unique
+root in `Bx`; (U) the candidate covers `Q` at `R11`; (L); `rho 11 Q = R11`; `R11` is the least
+covering radius (centers unrestricted); (N1) `rho 11 V < R11` and (N2) `rho 11 V < rho 11 Q`
+for every finite `V ⊆ Q`. -/
+theorem p11_claims :
+    (∃! x : Fin 6 → ℝ, x ∈ Bx ∧ sys x = 0) ∧
+    (∃ F : Fin 11 → Pt, (∀ i, F i ∈ Q) ∧ Cover Q F R11) ∧
+    (∀ (F : Fin 11 → Pt) (r : ℝ), Cover Q F r → R11 ≤ r) ∧
+    rho 11 Q = R11 ∧
+    IsLeast {r : ℝ | ∃ F : Fin 11 → Pt, Cover Q F r} R11 ∧
+    (∀ V : Finset Pt, (∀ v ∈ V, v ∈ Q) → rho 11 (V : Set Pt) < R11) ∧
+    (∀ V : Finset Pt, (∀ v ∈ V, v ∈ Q) → rho 11 (V : Set Pt) < rho 11 Q) :=
+  ⟨C0, U, lowerBound, p11_main.1.1, p11_main.1.2.1, N1, p11_main.1.2.2⟩
+
+end P11
+
+end

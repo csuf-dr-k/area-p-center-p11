@@ -1,0 +1,25 @@
+===== target 1: Research/ExactOptimalityP11/cert/P11Cert/Final.lean (exit 0, 2026-12-16T20:15:00+00:00 .. 2026-12-16T20:15:05+00:00)
+@@RPA:CHECK:P11.p11_claims
+P11.p11_claims : (∃! x, x ∈ P11.Bx ∧ P11.sys x = 0) ∧
+  (∃ F, (∀ (i : Fin 11), F i ∈ P11.Q) ∧ P11.Cover P11.Q F P11.R11) ∧
+    (∀ (F : Fin 11 → P11.Pt) (r : ℝ), P11.Cover P11.Q F r → P11.R11 ≤ r) ∧
+      P11.rho 11 P11.Q = P11.R11 ∧
+        IsLeast {r | ∃ F, P11.Cover P11.Q F r} P11.R11 ∧
+          (∀ (V : Finset P11.Pt), (∀ v ∈ V, v ∈ P11.Q) → P11.rho 11 ↑V < P11.R11) ∧
+            ∀ (V : Finset P11.Pt), (∀ v ∈ V, v ∈ P11.Q) → P11.rho 11 ↑V < P11.rho 11 P11.Q
+@@RPA:AXIOMS:P11.p11_claims
+'P11.p11_claims' depends on axioms: [propext, Classical.choice, Quot.sound]
+@@RPA:END:P11.p11_claims
+@@RPA:CHECK:P11.p11_main
+P11.p11_main : (P11.rho 11 P11.Q = P11.R11 ∧
+    IsLeast {r | ∃ F, P11.Cover P11.Q F r} P11.R11 ∧
+      ∀ (V : Finset P11.Pt), (∀ v ∈ V, v ∈ P11.Q) → P11.rho 11 ↑V < P11.rho 11 P11.Q) ∧
+  P11.FarFieldW
+@@RPA:AXIOMS:P11.p11_main
+'P11.p11_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+@@RPA:END:P11.p11_main
+@@RPA:CHECK:P11.lowerBound
+P11.lowerBound : P11.LowerBound
+@@RPA:AXIOMS:P11.lowerBound
+'P11.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@@RPA:END:P11.lowerBound

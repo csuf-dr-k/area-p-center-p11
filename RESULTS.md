@@ -1,0 +1,16 @@
+# Results ledger: Area p-center problem for p = 11
+
+Generated from the append-only `verification/ledger.jsonl`. Earlier entries are never rewritten;
+corrections and retractions are appended as new milestones.
+
+## Current claims (latest revision of each claim)
+
+| Claim | Milestone tag | Proof status | First verified (UTC) | Private receipt |
+|---|---|---|---|---|
+| `optimality` | `proof/optimality/20261216T200011Z-v1` | VERIFIED_STANDARD_FOUNDATIONS | 2026-12-16T20:00:11Z | pending |
+
+## Event ledger (chronological, append-only)
+
+| Recorded (UTC) | Event | Milestone | Details |
+|---|---|---|---|
+| 2026-12-16T21:27:18Z | PROOF_MILESTONE | `optimality/20261216T200011Z-v1` | tag `proof/optimality/20261216T200011Z-v1`; status VERIFIED_STANDARD_FOUNDATIONS; first verified 2026-12-16T20:00:11Z; manifest SHA-256 `b6a1adc36c2afc5d3fcd39a44b7fb45e6831aeadaf6ffb241eda96588191df11` |
