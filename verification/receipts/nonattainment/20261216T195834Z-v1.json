@@ -1,0 +1,35 @@
+{
+  "schema": "research-private-archive/receipt-v1",
+  "problem_id": "area-p-center-p11",
+  "claim_id": "nonattainment",
+  "milestone_id": "nonattainment/20261216T195834Z-v1",
+  "tag": "proof/nonattainment/20261216T195834Z-v1",
+  "tag_object": "2f51911a522e00a4cb384b54a8a738c565d350ce",
+  "proof_commit": "02cf8cd6edc54d5d7e4f2b7919ce55d05c0f3206",
+  "source_manifest_path": "verification/milestones/nonattainment/20261216T195834Z-v1/source.sha256",
+  "source_manifest_sha256": "9d13acf9a0d36a589bc14fc019365733b1d07f0798eb6bebf4ade9f34804ebbe",
+  "proof_status": "VERIFIED_STANDARD_FOUNDATIONS",
+  "first_verified_utc": "2026-12-16T19:58:34Z",
+  "repository": "csuf-dr-k/area-p-center-p11",
+  "visibility_at_receipt": "PRIVATE",
+  "issue": {
+    "id": 7063930035,
+    "number": 2,
+    "html_url": "https://github.com/csuf-dr-k/area-p-center-p11/issues/2",
+    "created_at": "2026-12-16T21:57:11Z",
+    "user_login": "csuf-dr-k",
+    "title": "proof-receipt: proof/nonattainment/20261216T195834Z-v1",
+    "body": "<!-- research-private-archive receipt v1 -->\nMilestone marker: proof-receipt:proof/nonattainment/20261216T195834Z-v1:02cf8cd6edc54d5d7e4f2b7919ce55d05c0f3206\nproblem_id: area-p-center-p11\nclaim_id: nonattainment\nmilestone_id: nonattainment/20261216T195834Z-v1\ntag: proof/nonattainment/20261216T195834Z-v1\ntag_object: 2f51911a522e00a4cb384b54a8a738c565d350ce\ncommit: 02cf8cd6edc54d5d7e4f2b7919ce55d05c0f3206\nsource_manifest: verification/milestones/nonattainment/20261216T195834Z-v1/source.sha256\nsource_manifest_sha256: 9d13acf9a0d36a589bc14fc019365733b1d07f0798eb6bebf4ade9f34804ebbe\nproof_status: VERIFIED_STANDARD_FOUNDATIONS\nfirst_verified_utc: 2026-12-16T19:58:34Z\n\nSupplementary server-timed record of a private push. Not a notarization or proof of priority.",
+    "body_sha256": "963d30499fa73bbbc7c9902ea76c359809a30ef396d492070dd25c0bd25fd63b"
+  },
+  "refetched_utc": "2026-12-16T21:57:21Z",
+  "refetch_matches": true,
+  "remote_verification": {
+    "method": "fresh shallow fetch of the tag into a temporary repository; every manifest entry re-hashed",
+    "files_verified": 2090,
+    "verified_utc": "2026-12-16T21:57:19Z",
+    "result": "PASS"
+  },
+  "remote_main_after_proof_push": "02cf8cd6edc54d5d7e4f2b7919ce55d05c0f3206",
+  "note": "A private issue is a supplementary server-timed record. Issue bodies can be edited or deleted by authorized actors and Git dates are user-controlled; this is not a notarization, legal proof of priority, or evidence that no one else has an earlier result."
+}
