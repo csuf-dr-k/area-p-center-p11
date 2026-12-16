@@ -7,10 +7,11 @@ corrections and retractions are appended as new milestones.
 
 | Claim | Milestone tag | Proof status | First verified (UTC) | Private receipt |
 |---|---|---|---|---|
-| `optimality` | `proof/optimality/20261216T200011Z-v1` | VERIFIED_STANDARD_FOUNDATIONS | 2026-12-16T20:00:11Z | pending |
+| `optimality` | `proof/optimality/20261216T200011Z-v1` | VERIFIED_STANDARD_FOUNDATIONS | 2026-12-16T20:00:11Z | issue #1 (2026-12-16T21:44:03Z) |
 
 ## Event ledger (chronological, append-only)
 
 | Recorded (UTC) | Event | Milestone | Details |
 |---|---|---|---|
 | 2026-12-16T21:27:18Z | PROOF_MILESTONE | `optimality/20261216T200011Z-v1` | tag `proof/optimality/20261216T200011Z-v1`; status VERIFIED_STANDARD_FOUNDATIONS; first verified 2026-12-16T20:00:11Z; manifest SHA-256 `b6a1adc36c2afc5d3fcd39a44b7fb45e6831aeadaf6ffb241eda96588191df11` |
+| 2026-12-16T21:44:13Z | RECEIPT_RECORDED | `optimality/20261216T200011Z-v1` | private issue #1 created 2026-12-16T21:44:03Z for commit `90eec7b432fded0a656e97bf338a13dab7c579c2`; `verification/receipts/optimality/20261216T200011Z-v1.json` |
