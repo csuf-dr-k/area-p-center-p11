@@ -28,3 +28,22 @@ Research handoff (ZIP, sha256 recorded) with the theorem contract for p = 11; fo
 - Workspace sources: `Research/ExactOptimalityP11/cert/P11Cert/Final.lean` → `Research/ExactOptimalityP11/cert/P11Cert/Final.lean`, `Research/ExactOptimalityP11/REPORT.md` → `proof/REPORT.md`, `Research/ExactOptimalityP11/ROADMAP.md` → `proof/ROADMAP.md`
 - AI assistance: Lean formalization, certificate generation and verification scripts were developed with Claude Code assistance under the authors' direction; the mathematical results are attributed to the authors.
 
+# Publication provenance
+
+## Replication
+
+On December 31, 2026 the researcher, Pawel Kalczynski, reported that the replicability of the exact proof for
+p = 11 is confirmed. This entry records that report. The logs of that run are not included here, and the milestone
+records above remain the evidence of the original verification. Replication is not an independent human review of
+the mathematics.
+
+## Publication changes
+
+Baseline commit before the publication changes: `d91f1244b02a3a0f5c981b519e2c740d7c744a2b`
+
+On December 31, 2026, `README.md` was rewritten in the format of the p <= 10 repositories, `REFERENCES.md` was
+added, and `CITATION.cff`, `THIRD_PARTY.md`, `RELEASE_CHECKLIST.md` and this section were updated. Their
+`SHA256SUMS` entries were refreshed. The Lean sources, certificates, dependency pins, verification scripts,
+research report and milestone records are unchanged from the baseline commit.
+
+Git timestamps alone are not proof of public priority.
