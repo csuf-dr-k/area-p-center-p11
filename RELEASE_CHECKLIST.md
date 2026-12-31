@@ -9,5 +9,5 @@ Status per claim: see `RESULTS.md`.
 - [x] Licenses: Apache-2.0 and CC BY 4.0
 - [x] Entire reachable history, tags, issues and Actions checked for restricted material on 2026-12-31
 - [x] Public repository: made public by the researcher before 2026-12-31
-- [ ] Zenodo release and DOI: recorded here after the release
+- [x] Zenodo deposit: version DOI 10.5281/zenodo.25836223, release `v1.0.0`, 2026-12-31
 - [ ] Independent human mathematical review

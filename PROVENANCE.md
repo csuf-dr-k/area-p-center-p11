@@ -33,17 +33,21 @@ Research handoff (ZIP, sha256 recorded) with the theorem contract for p = 11; fo
 ## Replication
 
 On December 31, 2026 the researcher, Pawel Kalczynski, reported that the replicability of the exact proof for
-p = 11 is confirmed. This entry records that report. The logs of that run are not included here, and the milestone
-records above remain the evidence of the original verification. Replication is not an independent human review of
-the mathematics.
+p = 11 is confirmed. This entry records that report. The logs of that run are not included here.
+The milestone records above remain the evidence of the original verification.
+Replication is not an independent human review of the mathematics.
 
 ## Publication changes
 
 Baseline commit before the publication changes: `d91f1244b02a3a0f5c981b519e2c740d7c744a2b`
 
 On December 31, 2026, `README.md` was rewritten in the format of the p <= 10 repositories, `REFERENCES.md` was
-added, and `CITATION.cff`, `THIRD_PARTY.md`, `RELEASE_CHECKLIST.md` and this section were updated. Their
-`SHA256SUMS` entries were refreshed. The Lean sources, certificates, dependency pins, verification scripts,
+added, and `CITATION.cff`, `THIRD_PARTY.md`, `RELEASE_CHECKLIST.md` and this section were updated.
+
+The `SHA256SUMS` entries were refreshed. The Lean sources, certificates, dependency pins, verification scripts,
 research report and milestone records are unchanged from the baseline commit.
+
+After the release, the DOI was added to `README.md`, `CITATION.cff`, `RELEASE_CHECKLIST.md` and this file, and
+their `SHA256SUMS` entries were refreshed. Release `v1.0.0`: commit `0bb01b310649c34de0a53fb49dd2eebc106fe2c2`, DOI 10.5281/zenodo.25836223.
 
 Git timestamps alone are not proof of public priority.
